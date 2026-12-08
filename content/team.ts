@@ -1,0 +1,222 @@
+/**
+ * Clinical roster from the migration workbook (Team sheet). Biographies are
+ * migrated from the previous /our-team page (content/legacy/team.json) without
+ * rewriting. `legacyHeading` links each record to its source entry; `bioFrom`
+ * marks where the biography starts after the qualification and title lines.
+ *
+ * Status rules (PRD section 12):
+ *  - "published": workbook row is Open, migrated as-is pending clinical sign-off.
+ *  - "held": workbook row is Blocked, or the person appears on the current site
+ *    but not in the workbook roster. Held people get no URL and no schema.
+ */
+export type TeamSeed = {
+  slug: string | null;
+  name: string;
+  team: string;
+  legacyHeading: string;
+  qualifications: string | null;
+  role: string | null;
+  bioFrom: string | null;
+  isPhysician: boolean;
+  status: "published" | "held";
+  reviewNote: string;
+  sortOrder: number;
+};
+
+export const TEAM: TeamSeed[] = [
+  {
+    slug: null,
+    name: "Dr Santhoshi SV",
+    team: "Dermatology",
+    legacyHeading: "Dr Santhoshi SV",
+    qualifications: "MBBS, MD (DVL)",
+    role: "Consultant Dermatologist, Aesthetic Dermatologist and Trichologist",
+    bioFrom: "Dr Santoshi SV is",
+    isPhysician: true,
+    status: "held",
+    reviewNote: "Blocked: resolve Santhoshi (heading) vs Santoshi (biography) with the practitioner before assigning a URL.",
+    sortOrder: 1,
+  },
+  {
+    slug: "dr-sreelalitha-v",
+    name: "Dr Sreelalitha V",
+    team: "Dermatology",
+    legacyHeading: "Dr Sreelalitha V",
+    qualifications: "MBBS, DA (DVL), Fellowship NSC (Singapore)",
+    role: "Consultant Dermatologist",
+    bioFrom: "Dr. Sreelalitha is",
+    isPhysician: true,
+    status: "published",
+    reviewNote: "Confirm the exact qualification labels and fellowship details.",
+    sortOrder: 2,
+  },
+  {
+    slug: "dr-sana-mariam-sankey",
+    name: "Dr Sana Mariam Sankey",
+    team: "Dermatology",
+    legacyHeading: "Dr. Sana Mariam Sankey",
+    qualifications: "MBBS, MD (DVL), DNB (DVL)",
+    role: "Consultant Dermatologist",
+    bioFrom: "Dr. Sana Mariam Sankey is",
+    isPhysician: true,
+    status: "published",
+    reviewNote: "Match the name and portrait to the correct biography and registration.",
+    sortOrder: 3,
+  },
+  {
+    slug: "dr-sukesh-ms",
+    name: "Dr Sukesh MS",
+    team: "Dermatology",
+    legacyHeading: "Dr. Sukesh MS",
+    qualifications: "MBBS, MD (DVL), DNB (DVL)",
+    role: "Consultant Dermatologist and Hair Transplant Surgeon · Director of Dermatology & Aesthetics",
+    bioFrom: "Dr. Sukesh MS is",
+    isPhysician: true,
+    status: "published",
+    reviewNote: "Confirm the director title, hair services and current consultation branches.",
+    sortOrder: 4,
+  },
+  {
+    slug: null,
+    name: "Dr Gayathri M",
+    team: "Dermatology",
+    legacyHeading: "Dr. Gayathri M",
+    qualifications: "MBBS, MD (DVL)",
+    role: "Consultant Dermatologist",
+    bioFrom: "Dr. Gayathri M is",
+    isPhysician: true,
+    status: "held",
+    reviewNote: "On the August 2026 /our-team snapshot but not in the workbook roster. Confirm before publishing.",
+    sortOrder: 5,
+  },
+  {
+    slug: null,
+    name: "Dr Chandana Reddy",
+    team: "Dermatology",
+    legacyHeading: "Dr Chandana Reddy",
+    qualifications: "MBBS, MD (DVL)",
+    role: "Consultant Dermatologist",
+    bioFrom: "Dr. Chandana is",
+    isPhysician: true,
+    status: "held",
+    reviewNote: "On the August 2026 /our-team snapshot but not in the workbook roster. Confirm before publishing.",
+    sortOrder: 6,
+  },
+  {
+    slug: null,
+    name: "Dr Shilpa Sharath Kumar",
+    team: "Cosmetology",
+    legacyHeading: "Dr. Shilpa Sharath Kumar",
+    qualifications: "MBBS, MSc Dermatology (UK), PG Dip Cosmetology",
+    role: null,
+    bioFrom: "Dr. Shilpa Sharath Kumar after",
+    isPhysician: true,
+    status: "held",
+    reviewNote: "Blocked: public copies list Dr Shilpa Sharath Kumar or Dr Tejaswini Satyanarayan. Publish only the approved cosmetology profile.",
+    sortOrder: 7,
+  },
+  {
+    slug: "dr-parikshith-hm",
+    name: "Dr Parikshith HM",
+    team: "Dentistry",
+    legacyHeading: "Dr. Parikshith HM",
+    qualifications: "BDS, MDS",
+    role: "Consultant Periodontist & Implantologist · Head of Operations",
+    bioFrom: "Dr Parikshith is",
+    isPhysician: false,
+    status: "published",
+    reviewNote: "Check the periodontics and implantology title with the dental register.",
+    sortOrder: 8,
+  },
+  {
+    slug: "dr-vishwas-b-v",
+    name: "Dr Vishwas B V",
+    team: "Dentistry",
+    legacyHeading: "Dr. Vishwas B V",
+    qualifications: "BDS, MDS",
+    role: "Endodontist and Cosmetic Dentist · Director of Dentistry",
+    bioFrom: "Dr. Vishwas B.V graduated",
+    isPhysician: false,
+    status: "published",
+    reviewNote: "Confirm the name format, director role and clinical focus.",
+    sortOrder: 9,
+  },
+  {
+    slug: "dr-vybhav-deraje",
+    name: "Dr Vybhav Deraje",
+    team: "Plastic Surgery",
+    legacyHeading: "Dr. Vybhav Deraje",
+    qualifications: "MBBS, MS, DNB (Plastic Surgery), Fellowship in Craniofacial Surgery (ACFU, Adelaide)",
+    role: "Consultant Plastic & Cosmetic Surgeon",
+    bioFrom: "Dr. Vybhav Deraje is",
+    isPhysician: true,
+    status: "published",
+    reviewNote: "Check current branch schedules and distinguish external hospital affiliations.",
+    sortOrder: 10,
+  },
+  {
+    slug: "dr-sanjog-sharma",
+    name: "Dr Sanjog Sharma",
+    team: "Plastic Surgery",
+    legacyHeading: "Dr. Sanjog Sharma",
+    qualifications: "MBBS, MS, DNB (Plastic Surgery)",
+    role: "Consultant Plastic & Cosmetic Surgeon · Director of Plastic Surgery",
+    bioFrom: "Dr. Sanjog Sharma is",
+    isPhysician: true,
+    status: "published",
+    reviewNote: "Verify the director role, credentials and approved procedures.",
+    sortOrder: 11,
+  },
+  {
+    slug: "dr-shifa-raheel",
+    name: "Dr Shifa Raheel",
+    team: "Plastic Surgery",
+    legacyHeading: "Dr. Shifa Raheel",
+    qualifications: "MBBS, DNB, M.Ch (Plastic Surgery), MRCS, Fellowship in Aesthetic Surgery (IAAPS)",
+    role: "Consultant Plastic Surgeon",
+    bioFrom: "Dr. Shifa Raheel is",
+    isPhysician: true,
+    status: "published",
+    reviewNote: "Confirm the role and permitted services independently of the team heading.",
+    sortOrder: 12,
+  },
+  {
+    slug: "dr-swathi-priya",
+    name: "Dr Swathi Priya",
+    team: "Maxillofacial Surgery",
+    legacyHeading: "Dr. Swathi Priya",
+    qualifications: "BDS, MDS, Fellowship in Facial Aesthetic Surgery",
+    role: "Consultant Maxillofacial Surgeon",
+    bioFrom: "Consultant Maxillofacial & Facial Cosmetic Surgeon specializing",
+    isPhysician: false,
+    status: "published",
+    reviewNote: "Verify the professional register and clinical remit before selecting schema.",
+    sortOrder: 13,
+  },
+  {
+    slug: "dr-arti-sharma",
+    name: "Dr Arti Sharma",
+    team: "Gynaecology",
+    legacyHeading: "Dr. Arti Sharma",
+    qualifications: "MBBS, DNB (Obs & Gyn), DCCG (Cosmetic Gynaecology)",
+    role: "Consultant – Woman Health and Cosmetic Gynaecology",
+    bioFrom: "Dr. Arti Sharma is",
+    isPhysician: true,
+    status: "published",
+    reviewNote: "Confirm the approved title and published service scope.",
+    sortOrder: 14,
+  },
+  {
+    slug: "rajeshwari-r-hanchinal",
+    name: "Rajeshwari R. Hanchinal",
+    team: "Nutrition",
+    legacyHeading: "Rajeshwari R. Hanchinal",
+    qualifications: "M.H.Sc (Food Science and Nutrition)",
+    role: "Consultant Nutritionist",
+    bioFrom: "Rajeshwari is a nutritionist",
+    isPhysician: false, // do not infer physician status
+    status: "published",
+    reviewNote: "Use the verified nutrition title. Do not infer physician status.",
+    sortOrder: 15,
+  },
+];

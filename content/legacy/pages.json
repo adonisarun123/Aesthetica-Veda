@@ -1,0 +1,2754 @@
+{
+ "/": {
+  "path": "/",
+  "snapshot": "cached",
+  "source_url": "https://aestheticaveda.com/",
+  "archive_url": "https://web.archive.org/web/cached/https://aestheticaveda.com/",
+  "html_sha256": "16f4091e1ebcec4f6b020e329653d47dd788eca08c2728951d2e3778c2ff4f35",
+  "doc_title": "Aesthetica Veda: Top Dermatologist, Dentist & Plastic Surgeon in Bangalore",
+  "meta_description": "Aesthetica Veda: Premium aesthetic services in Bangalore. Whitefield, Koramangala & HRBR Layout. Dermatologist in Whitefield. Dermatologist in Koramangala. Plastic surgeon Bangalore. Dermatologist in Kammanahalli. Dentist in Whitefield",
+  "blocks": [
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/blob-6bc2043.png",
+    "alt": "Aesthetica Veda",
+    "aid": "HEADER_LOGO_RENDERED"
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/blob-6bc2043.png",
+    "alt": "Aesthetica Veda",
+    "aid": "HEADER_LOGO_RENDERED"
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/slider-bg1_1-transformed.webp",
+    "alt": "Close-up of a woman's face with hexagonal grid overlay highlighting skin care.",
+    "aid": "HEADER_SECTION"
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/logo/logo%20(1).png",
+    "alt": "Logo of Swan Valley Estate, a winery in Western Australia.",
+    "aid": ""
+   },
+   {
+    "tag": "h4",
+    "aid": "ABOUT_HEADLINE_RENDERED0",
+    "text": "Comprehensive Cosmetic Care"
+   },
+   {
+    "tag": "p",
+    "aid": "ABOUT_DESCRIPTION_RENDERED0",
+    "text": "Aesthetica Veda is a leading chain of cosmetic clinics offering a wide range of services, including dermatology, dentistry, and plastic surgery. Our experts provide top-quality skin care, hair care, dental care, and cosmetic surgery treatments to help our patients look and feel their best. We are recognized as one of the best skin care clinics in Bangalore, featuring some of the best dermatologists in Koramangala, Whitefield & HRBR Layout, as well as a skilled dentist in Whitefield and top plastic surgeons in Bangalore. Our clinics are conveniently located in Whitefield, Koramangala, and HRBR Layout."
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Book Appointment"
+   },
+   {
+    "tag": "h2",
+    "aid": "ABOUT_SECTION_TITLE_RENDERED",
+    "text": "Our Signature Service"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_HEADLINE_RENDERED0",
+    "text": "Hair Transplant"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_IMAGE_RENDERED0",
+    "text": "Hair Transplant"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_IMAGE_RENDERED0",
+    "text": "Hair Transplant"
+   },
+   {
+    "tag": "div",
+    "aid": "ABOUT_CTA_BTN_RENDERED0",
+    "text": "Know More"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_HEADLINE_RENDERED1",
+    "text": "Clear Aligners"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_IMAGE_RENDERED1",
+    "text": "Hair Transplant"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_IMAGE_RENDERED1",
+    "text": "Hair Transplant"
+   },
+   {
+    "tag": "div",
+    "aid": "ABOUT_CTA_BTN_RENDERED1",
+    "text": "Know More"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_HEADLINE_RENDERED2",
+    "text": "Laser Hair Removal"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_IMAGE_RENDERED2",
+    "text": "Laser Hair Removal"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_IMAGE_RENDERED2",
+    "text": "Laser Hair Removal"
+   },
+   {
+    "tag": "div",
+    "aid": "ABOUT_CTA_BTN_RENDERED2",
+    "text": "Know More"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_HEADLINE_RENDERED3",
+    "text": "Scar Treatment"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_IMAGE_RENDERED3",
+    "text": "Laser Hair Removal"
+   },
+   {
+    "tag": "h3",
+    "aid": "ABOUT_IMAGE_RENDERED3",
+    "text": "Laser Hair Removal"
+   },
+   {
+    "tag": "div",
+    "aid": "ABOUT_CTA_BTN_RENDERED3",
+    "text": "Know More"
+   },
+   {
+    "tag": "h2",
+    "aid": "ABOUT_SECTION_TITLE_RENDERED",
+    "text": "What We Offer"
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/stock/83273",
+    "alt": "A person applying hand cream to another's hand in a clinical setting.",
+    "aid": ""
+   },
+   {
+    "tag": "h4",
+    "aid": "ABOUT_HEADLINE_RENDERED0",
+    "text": "Expert Care"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "State-of-the-Art Technology"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "State-of-the-Art Technology"
+   },
+   {
+    "tag": "p",
+    "aid": "ABOUT_DESCRIPTION_RENDERED0",
+    "text": "Aesthetica Veda is a leading chain of cosmetic clinics offering a wide range of services, including dermatology, dentistry, and plastic surgery. Our experts provide top-quality skin care, hair care, dental care, and cosmetic surgery treatments to help our patients look and feel their best. We are recognized as one of the best skin care cl"
+   },
+   {
+    "tag": "div",
+    "aid": "ABOUT_CONTENT_DESCRIPTION_EXPAND_ICON",
+    "text": "Show More"
+   },
+   {
+    "tag": "p",
+    "aid": "ABOUT_DESCRIPTION_RENDERED0",
+    "text": "Aesthetica Veda is a leading chain of cosmetic clinics offering a wide range of services, including dermatology, dentistry, and plastic surgery. Our experts provide top-quality skin care, hair care, dental care, and cosmetic surgery treatments to help our patients look and feel their best. We are recognized as one of the best skin care clinics in Bangalore, featuring some of the best dermatologists in Koramangala and Whitefield, as well as a skilled dentist in Whitefield and top plastic surgeons in Bangalore. Our clinics are conveniently located in Whitefield, Koramangala, and HRBR Layout."
+   },
+   {
+    "tag": "div",
+    "aid": "ABOUT_CONTENT_DESCRIPTION_COLLAPSE_ICON",
+    "text": "Show Less"
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/stock/QBQnW5x",
+    "alt": "Confident male doctor with glasses and stethoscope standing with arms crossed.",
+    "aid": ""
+   },
+   {
+    "tag": "h4",
+    "aid": "ABOUT_HEADLINE_RENDERED1",
+    "text": "State-of-the-Art Technology"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "State-of-the-Art Technology"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "State-of-the-Art Technology"
+   },
+   {
+    "tag": "p",
+    "aid": "ABOUT_DESCRIPTION_RENDERED1",
+    "text": "At Aesthetica Veda, we utilize the latest technology and equipment to offer the most advanced cosmetic treatments and procedures for our patients. Care is provided by some of the Best Dermatologists in Koramangala, the Best Dermatologists in Whitefield, as well as leading Plastic surgeons in Bangalore and a top Dentist in Whitefield."
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/stock/lbwaP11",
+    "alt": "Close-up of a woman's face with highlighted skin areas for analysis or treatment.",
+    "aid": ""
+   },
+   {
+    "tag": "h4",
+    "aid": "ABOUT_HEADLINE_RENDERED2",
+    "text": "Compassionate Care"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "State-of-the-Art Technology"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "Compassionate Care"
+   },
+   {
+    "tag": "p",
+    "aid": "ABOUT_DESCRIPTION_RENDERED2",
+    "text": "We understand that cosmetic treatments can be frustrating and sometimes even scary, whether you're visiting a dentist in Whitefield or seeking advice from a dermatologist in Kammanahalli. That's why we take the time to listen to our patients and provide compassionate care, ensuring you feel comfortable whether you're consulting a dermatol"
+   },
+   {
+    "tag": "div",
+    "aid": "ABOUT_CONTENT_DESCRIPTION_EXPAND_ICON",
+    "text": "Show More"
+   },
+   {
+    "tag": "p",
+    "aid": "ABOUT_DESCRIPTION_RENDERED2",
+    "text": "We understand that cosmetic treatments can be frustrating and sometimes even scary, whether you're visiting a dentist in Whitefield or seeking advice from a dermatologist in Kammanahalli. That's why we take the time to listen to our patients and provide compassionate care, ensuring you feel comfortable whether you're consulting a dermatologist in Koramangala, a dermatologist in Whitefield, or a plastic surgeon in Bangalore."
+   },
+   {
+    "tag": "div",
+    "aid": "ABOUT_CONTENT_DESCRIPTION_COLLAPSE_ICON",
+    "text": "Show Less"
+   },
+   {
+    "tag": "h2",
+    "aid": "ABOUT_SECTION_TITLE_RENDERED",
+    "text": "Our Story"
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/blob-1b6b7db.png",
+    "alt": "Scrabble tiles spelling the word February on a white background.",
+    "aid": ""
+   },
+   {
+    "tag": "h4",
+    "aid": "ABOUT_HEADLINE_RENDERED0",
+    "text": "Whitefield"
+   },
+   {
+    "tag": "p",
+    "aid": "ABOUT_DESCRIPTION_RENDERED0",
+    "text": "Aesthetica Veda is a leading chain of cosmetic clinics offering a wide range of services, including dermatology, dentistry, and plastic surgery. We opened our flagship clinic in Whitefield in Feb 2022. Our experts provide top-quality skin care, hair care, dental care, and cosmetic surgery treatments to help our patients look and feel their best. We are recognized as one of the best skin care clinics in Bangalore."
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/blob-cc9b17c.png",
+    "alt": "Wooden blocks spelling out 'SEPTEMBER' on a white background.",
+    "aid": ""
+   },
+   {
+    "tag": "h4",
+    "aid": "ABOUT_HEADLINE_RENDERED1",
+    "text": "HRBR Layout"
+   },
+   {
+    "tag": "p",
+    "aid": "ABOUT_DESCRIPTION_RENDERED1",
+    "text": "At Aesthetica Veda, we utilize the latest technology and equipment to offer the most advanced cosmetic treatments and procedures for our patients. We continued our growth with a second clinic in HRBR Layout in September 2022. This branch has the Best Dermatologists Dentist & Plastic surgeons in Kammanahalli area."
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/August.png",
+    "alt": "Wooden blocks spell out the word AUGUST.",
+    "aid": ""
+   },
+   {
+    "tag": "h4",
+    "aid": "ABOUT_HEADLINE_RENDERED2",
+    "text": "Koramangala"
+   },
+   {
+    "tag": "p",
+    "aid": "ABOUT_DESCRIPTION_RENDERED2",
+    "text": "We then opened doors in Koramangala in August 2023 at the beautiful premises of Docube Healthcare. We have Dermatology, Dentistry & Plastic surgery services at Koramangala branch."
+   },
+   {
+    "tag": "h2",
+    "aid": "RSS_SECTION_TITLE_RENDERED",
+    "text": "Blogs"
+   },
+   {
+    "tag": "h2",
+    "aid": "VIDEO_SECTION_TITLE_RENDERED",
+    "text": "Clinic Tour"
+   },
+   {
+    "tag": "video",
+    "id": "25ijlpqunzQ"
+   },
+   {
+    "tag": "h4",
+    "aid": "VIDEO_HEADLINE_RENDERED0",
+    "text": "Whitefield branch"
+   },
+   {
+    "tag": "video",
+    "id": "vXMd00rIhJE"
+   },
+   {
+    "tag": "h4",
+    "aid": "VIDEO_HEADLINE_RENDERED1",
+    "text": "HRBR Layout branch"
+   },
+   {
+    "tag": "video",
+    "id": "gd9cDO0_Q4M"
+   },
+   {
+    "tag": "h4",
+    "aid": "VIDEO_HEADLINE_RENDERED2",
+    "text": "Koramangala branch"
+   },
+   {
+    "tag": "h2",
+    "aid": "REVIEWS_SECTION_TITLE_RENDERED",
+    "text": "Our Patients Speak For Us"
+   },
+   {
+    "tag": "h2",
+    "aid": "PRODUCT_GROUP_TITLE_RENDERED",
+    "text": "Featured Products"
+   },
+   {
+    "tag": "h3",
+    "aid": "LOGOS_SECTION_TITLE_RENDERED",
+    "text": "Our Affiliations"
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/logo-diamond-glow-800x450-1.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/Dente91__Logo_1_2.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/derma_lasertech_pvt_ltd_cover.jpeg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/Allergan_Logo.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/images.jpeg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/restylane.jpeg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/Juvederm.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/invisalign-vector-logo.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/Juvederm.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/invisalign-vector-logo.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/logo-diamond-glow-800x450-1.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/Dente91__Logo_1_2.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/derma_lasertech_pvt_ltd_cover.jpeg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/Allergan_Logo.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/images.jpeg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/restylane.jpeg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/Juvederm.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/invisalign-vector-logo.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/logo-diamond-glow-800x450-1.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/Dente91__Logo_1_2.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "h2",
+    "aid": "CONTACT_SECTION_TITLE_REND",
+    "text": "Contact Us"
+   },
+   {
+    "tag": "h4",
+    "aid": "CONTACT_FORM_TITLE_REND",
+    "text": "Drop us a line!"
+   },
+   {
+    "tag": "div",
+    "aid": "CONTACT_FORM_NAME",
+    "text": "Name*"
+   },
+   {
+    "tag": "div",
+    "aid": "CONTACT_FORM_EMAIL",
+    "text": "Email*"
+   },
+   {
+    "tag": "div",
+    "aid": "CONTACT_FORM_PHONE",
+    "text": "Phone*"
+   },
+   {
+    "tag": "div",
+    "aid": "CONTACT_FILE_INPUT_REND",
+    "text": "Attach Files"
+   },
+   {
+    "tag": "div",
+    "aid": "CONTACT_ATTACHMENT_COUNT_REND",
+    "text": "Attachments (0)"
+   },
+   {
+    "tag": "button",
+    "aid": "CONTACT_SUBMIT_BUTTON_REND",
+    "text": "Send"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_FORM_CONTAINER_REND",
+    "text": "This site is protected by reCAPTCHA and the Google"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_FORM_CONTAINER_REND",
+    "text": "Privacy Policy and"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_FORM_CONTAINER_REND",
+    "text": "Terms of Service apply."
+   },
+   {
+    "tag": "h4",
+    "aid": "CONTACT_INTRO_HEADING_REND",
+    "text": "Better yet, see us in person!"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INTRO_DESC_REND",
+    "text": "At Aesthetica, we truly care about our patients. Whether you’re looking for a dentist in Whitefield or need to consult with a dermatologist in Kammanahalli, Koramangala, or Whitefield, don’t hesitate to visit us during our normal business hours. We also have a skilled plastic surgeon in Bangalore available to assist you."
+   },
+   {
+    "tag": "div",
+    "aid": "CONTACT_INFO_WHATS_APP_REND",
+    "text": "Message us on WhatsApp"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INFO_CONTAINER_REND",
+    "text": "WHITEFIELD"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INFO_PHONE_REND",
+    "text": "+91 63667 89520 HRBR LAYOUT"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INFO_PHONE_REND",
+    "text": "+91 6366789521 KORAMANGALA"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INFO_PHONE_REND",
+    "text": "+91 6366789522"
+   },
+   {
+    "tag": "h4",
+    "aid": "CONTACT_HOURS_TITLE_REND",
+    "text": "Hours"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_HOURS_COLLAPSED_LABEL",
+    "text": "Open today"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_HOURS_COLLAPSED_HR_LABEL",
+    "text": "10:30 am – 07:30 pm"
+   },
+   {
+    "tag": "h2",
+    "aid": "SECTION_TITLE_REND",
+    "text": "Subscribe"
+   },
+   {
+    "tag": "p",
+    "aid": "FORM_DESC_REND",
+    "text": "For further information and updates stay connected Best Plastic surgeon bangalore. Best Dermatalogist in bangalore. Best Dentist in bangalore. Best Skin care clinic Best Plastic surgeon in Whitefield Best Dermatalogist in Whitefield Best Dentists in Whitefield Best Plastic Surgeon in HRBR Layout Best Dermatalogist in HRBR Layout Best Dentist in HRBR Layout Best Plastic Surgeon in Koramangala Best Dermatalogist in Koramangala Best Dentist in Koramanagala"
+   },
+   {
+    "tag": "div",
+    "aid": "SUBSCRIBE_INNER_FORM_REND",
+    "text": "Email"
+   },
+   {
+    "tag": "button",
+    "aid": "SUBSCRIBE_SUBMIT_BUTTON_REND",
+    "text": "Sign up"
+   }
+  ]
+ },
+ "/contact-us": {
+  "path": "/contact-us",
+  "snapshot": "cached",
+  "source_url": "https://aestheticaveda.com/contact-us",
+  "archive_url": "https://web.archive.org/web/cached/https://aestheticaveda.com/contact-us",
+  "html_sha256": "c2ca05f89bee59bc3c628c491de40a98ec6da64d2a35644be18417ea28c976d8",
+  "doc_title": "Aesthetica Veda - Contact Us",
+  "meta_description": "Book your appointment today at Aesthetica Veda in Bengaluru! Contact us on for more details or to schedule your consultation.",
+  "blocks": [
+   {
+    "tag": "h1",
+    "aid": "CONTACT_FORM_TITLE_REND",
+    "text": "Book Appointment"
+   },
+   {
+    "tag": "div",
+    "aid": "CONTACT_FORM_NAME",
+    "text": "Name*"
+   },
+   {
+    "tag": "div",
+    "aid": "CONTACT_FORM_PHONE",
+    "text": "Phone*"
+   },
+   {
+    "tag": "div",
+    "aid": "CONTACT_FORM_EMAIL",
+    "text": "Email*"
+   },
+   {
+    "tag": "button",
+    "aid": "CONTACT_SUBMIT_BUTTON_REND",
+    "text": "Book an Appointment"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_FORM_CONTAINER_REND",
+    "text": "This site is protected by reCAPTCHA and the Google"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_FORM_CONTAINER_REND",
+    "text": "Privacy Policy and"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_FORM_CONTAINER_REND",
+    "text": "Terms of Service apply."
+   },
+   {
+    "tag": "h4",
+    "aid": "CONTACT_INTRO_HEADING_REND",
+    "text": "Better yet, see us in person!"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INTRO_DESC_REND",
+    "text": "We love our customers, so feel free to visit during normal business hours. contact us on"
+   },
+   {
+    "tag": "h4",
+    "aid": "CONTACT_INFO_BIZ_NAME_REND",
+    "text": "Aesthetica Veda"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INFO_CONTAINER_REND",
+    "text": "Whitefield"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INFO_PHONE_REND",
+    "text": "+91 6366789520 HRBR Layout"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INFO_PHONE_REND",
+    "text": "+91 6366789521 Koramangala"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_INFO_PHONE_REND",
+    "text": "+91 6366789522"
+   },
+   {
+    "tag": "h4",
+    "aid": "CONTACT_HOURS_TITLE_REND",
+    "text": "Hours"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_HOURS_COLLAPSED_LABEL",
+    "text": "Open today"
+   },
+   {
+    "tag": "p",
+    "aid": "CONTACT_HOURS_COLLAPSED_HR_LABEL",
+    "text": "10:30 am – 07:30 pm"
+   },
+   {
+    "tag": "h4",
+    "aid": "JOB_POSTING_INTRO_HEADING_REND",
+    "text": "Careers"
+   },
+   {
+    "tag": "p",
+    "aid": "JOB_POSTING_INTRO_DESC_REND",
+    "text": "If you're interested in one of our open positions, start by applying here and attaching your resume."
+   },
+   {
+    "tag": "h4",
+    "aid": "JOB_POSTING_FORM_TITLE_REND",
+    "text": "Apply Now"
+   },
+   {
+    "tag": "div",
+    "aid": "JOB_POSTING_FORM_NAME",
+    "text": "Name*"
+   },
+   {
+    "tag": "div",
+    "aid": "JOB_POSTING_FORM_PHONE",
+    "text": "Phone*"
+   },
+   {
+    "tag": "div",
+    "aid": "JOB_POSTING_FORM_EMAIL",
+    "text": "Email*"
+   },
+   {
+    "tag": "div",
+    "aid": "JOB_POSTING_FILE_INPUT_REND",
+    "text": "Attach Resume"
+   },
+   {
+    "tag": "div",
+    "aid": "JOB_POSTING_ATTACHMENT_COUNT_REND",
+    "text": "Attachments (0)"
+   },
+   {
+    "tag": "p",
+    "aid": "JOB_POSTING_FORM_CONTAINER_REND",
+    "text": "This site is protected by reCAPTCHA and the Google"
+   },
+   {
+    "tag": "p",
+    "aid": "JOB_POSTING_FORM_CONTAINER_REND",
+    "text": "Privacy Policy and"
+   },
+   {
+    "tag": "p",
+    "aid": "JOB_POSTING_FORM_CONTAINER_REND",
+    "text": "Terms of Service apply."
+   },
+   {
+    "tag": "button",
+    "aid": "JOB_POSTING_SUBMIT_BUTTON_REND",
+    "text": "Submit Application"
+   }
+  ]
+ },
+ "/privacy-policy": {
+  "path": "/privacy-policy",
+  "snapshot": "20260520123002",
+  "source_url": "https://aestheticaveda.com/privacy-policy",
+  "archive_url": "https://web.archive.org/web/20260520123002/https://aestheticaveda.com/privacy-policy",
+  "html_sha256": "7fea3e7a3b3fd752c09fdb4041ae6ed53ec2ca38202369948052fc35282bae52",
+  "doc_title": "Aesthetica Veda - online",
+  "meta_description": "Aesthetica Veda privacy policy goes over the information we collect from customers and explains your choices surrounding how we use information about you",
+  "blocks": [
+   {
+    "tag": "h1",
+    "aid": "PRIVACY_SECTION_TITLE_RENDERED",
+    "text": "Privacy Policy"
+   },
+   {
+    "tag": "p",
+    "aid": "PRIVACY_CONTENT_RENDERED",
+    "text": "We value your privacy. While we do not currently collect personal information through this website, any information you voluntarily provide through email or direct communication will be handled with care and confidentiality. Aesthetica Veda (“we,” “our,” or “us”) is committed to protecting your privacy. This Privacy Policy outlines how we collect, use, store, and protect any personal information you provide when interacting with us, whether in person at our clinic, via our website"
+   },
+   {
+    "tag": "p",
+    "aid": "PRIVACY_CONTENT_RENDERED",
+    "text": "www.aestheticaveda.com, by phone, email, or other means."
+   }
+  ]
+ },
+ "/terms-and-conditions": {
+  "path": "/terms-and-conditions",
+  "snapshot": "20260716113639",
+  "source_url": "https://aestheticaveda.com/terms-and-conditions",
+  "archive_url": "https://web.archive.org/web/20260716113639/https://aestheticaveda.com/terms-and-conditions",
+  "html_sha256": "983a49e1953abbd57b629b33e2dbb3290419e2987c84c1e7609ab4f93580f7d4",
+  "doc_title": "Aesthetica Veda - Terms and Conditions",
+  "meta_description": "Explore the Terms and Conditions of Aesthetica Veda for details on clinic services, payments, and our return and refund policy.",
+  "blocks": [
+   {
+    "tag": "h1",
+    "aid": "TERMS_SECTION_TITLE_RENDERED",
+    "text": "Terms and Conditions"
+   },
+   {
+    "tag": "p",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "Welcome to Aesthetica Veda. These Terms and Conditions (“Terms”) govern your use of our website ["
+   },
+   {
+    "tag": "p",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "www.aestheticaveda.com] operated by Aesthetica Veda, based in India. By accessing or using this website, you agree to be bound by these Terms. If you do not agree with any part of the Terms, please do not use our website."
+   },
+   {
+    "tag": "h2",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "1. Clinic Services and Products"
+   },
+   {
+    "tag": "p",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "Aesthetica Veda provides aesthetic medical services and offers a range of skincare and wellness products. All services and products are subject to availability and professional suitability."
+   },
+   {
+    "tag": "h2",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "2. Payments"
+   },
+   {
+    "tag": "p",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "All payments for clinic services and product purchases are made directly at the clinic or through direct communication with our team. We do not currently support online payment or account creation through the website."
+   },
+   {
+    "tag": "h2",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "3. Shipping and Delivery"
+   },
+   {
+    "tag": "p",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "Products purchased through Aesthetica Veda are delivered via standard delivery services within India. Delivery timelines will be communicated at the time of purchase."
+   },
+   {
+    "tag": "h2",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "4. Use of Website"
+   },
+   {
+    "tag": "p",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "You may browse our website without creating an account. All content provided on this website is for informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment."
+   },
+   {
+    "tag": "h2",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "5. Intellectual Property"
+   },
+   {
+    "tag": "p",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "All content on this website, including text, images, graphics, logos, and trademarks, is the property of Aesthetica Veda and is protected under applicable intellectual property laws. Unauthorized use of any content is strictly prohibited."
+   },
+   {
+    "tag": "h2",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "6. Limitation of Liability"
+   },
+   {
+    "tag": "p",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "Aesthetica Veda will not be liable for any indirect, incidental, or consequential damages arising from your use of our website or products, to the extent permitted under Indian law."
+   },
+   {
+    "tag": "h2",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "7. Jurisdiction"
+   },
+   {
+    "tag": "p",
+    "aid": "TERMS_CONTENT_RENDERED",
+    "text": "These Terms are governed by the laws of India. Any disputes arising out of or related to these Terms or your use of the website will be subject to the exclusive jurisdiction of the courts located in India."
+   },
+   {
+    "tag": "h2",
+    "aid": "RETURN_REFUND_SECTION_TITLE_RENDERED",
+    "text": "Return and Refund Policy"
+   },
+   {
+    "tag": "p",
+    "aid": "RETURN_REFUND_CONTENT_RENDERED",
+    "text": "Due to the nature of our products, we do not accept returns unless the item is defective or damaged upon receipt. In such cases, you must contact us within 3 days of delivery to request a replacement or refund. Please provide clear photographic evidence of the defect."
+   }
+  ]
+ },
+ "/shop": {
+  "path": "/shop",
+  "snapshot": "20260520140713",
+  "source_url": "https://aestheticaveda.com/shop",
+  "archive_url": "https://web.archive.org/web/20260520140713/https://aestheticaveda.com/shop",
+  "html_sha256": "ce79ebd3dfb8c01dcf0be087d6e98220d2dedef268bdbc9e55d23bc39805ef06",
+  "doc_title": "Aesthetica Veda: Premier Skin, Hair & Dental Care in Whitefield. Best Plastic Surgery Bangalore",
+  "meta_description": "Explore Aesthetica Veda for premier skin, hair, and dental care in Whitefield. Cutting edge Plastic Surgery in Bangalore. ",
+  "blocks": [
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/blob-6bc2043.png",
+    "alt": "Aesthetica Veda",
+    "aid": "HEADER_LOGO_RENDERED"
+   },
+   {
+    "tag": "img",
+    "src": "https://img1.wsimg.com/isteam/ip/1826314b-e2cd-4b85-ba30-cecff9120577/blob-6bc2043.png",
+    "alt": "Aesthetica Veda",
+    "aid": "HEADER_LOGO_RENDERED"
+   }
+  ]
+ },
+ "/blog": {
+  "path": "/blog",
+  "snapshot": "cached",
+  "source_url": "https://aestheticaveda.com/blog",
+  "archive_url": "https://web.archive.org/web/cached/https://aestheticaveda.com/blog",
+  "html_sha256": "33bfc2ac33fa814141e5fbd6c31b8fe5b22403c6044648bfc25dc57ce277ebdc",
+  "doc_title": "Discover the Finest Skin, Body, Hair, and Dental Clinics in Bangalore | Aesthetica Veda",
+  "meta_description": "With our state-of-the-art clinic and a team of experienced professionals, we are dedicated to enhancing your natural beauty and overall well-being. Explore our range of advanced treatments and personalized services tailored to meet your unique needs.",
+  "blocks": [
+   {
+    "tag": "h1",
+    "aid": "",
+    "text": "Blog"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/66fe73d6274f3.webp",
+    "alt": "Acne Solutions for All Ages: Treatment Options for Clearer Skin",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Acne Solutions for All Ages: Treatment Options for Clearer Skin"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Acne is a common skin condition that affects people of all ages, from teenagers to adults. While often associated with adolescence, many adults continue to struggle with acne well into their 30s, 4..."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Read More"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/66ab559566d79.webp",
+    "alt": "Understanding the Link Between Oral Health and Overall Health",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Understanding the Link Between Oral Health and Overall Health"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Oral health is often seen as separate from overall health, focusing mainly on teeth and gums. However, research increasingly shows that oral health is closely linked to overall well-being, highligh..."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Read More"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/669908c376a05.webp",
+    "alt": "Discover the Magic of Aesthetica Veda Clinic: Where Beauty Meets Science.",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Discover the Magic of Aesthetica Veda Clinic: Where Beauty Meets Science."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Welcome to a place where beauty blends effortlessly with science, where every aesthetic desire finds its ideal match— We believe that beauty is not a luxury reserved for the privileged few bu..."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Read More"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/66501a6a56d8a.webp",
+    "alt": "Fighting hair loss?  Here's Why a Hair Transplant Should Be Your Top Choice",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Fighting hair loss? Here's Why a Hair Transplant Should Be Your Top Choice"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Hair loss can have a profound psychological impact on an individual, triggering feelings of anxiety, sadness, and a decline in self-confidence. While various factors can contribute to hair loss, he..."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Read More"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/6634c4aebf0ed.webp",
+    "alt": "Saving Your Smile: The Benefits of Root Canal Treatment",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Saving Your Smile: The Benefits of Root Canal Treatment"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "The persistent throbbing toothache can disturb your sleep, concentration, and overall health. Earlier, severe toothaches often led to the consideration of tooth extraction, a prospect that many fin..."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Read More"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/65e810dae852d.webp",
+    "alt": "Acne is the most common problem in adolescents and young adults",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Acne is the most common problem in adolescents and young adults"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Acne is the most common problem in adolescents and young adults . A wide range of therapeutic options are available,including topicals and systemic therapies."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Chemical peeling is a..."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Read More"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/65e810b4ec0d2.webp",
+    "alt": "Acne solutions that work: Effective treatments for clearer skin at  Aesthetica Veda",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Acne solutions that work: Effective treatments for clearer skin at Aesthetica Veda"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Uncover the secrets to clear, radiant skin with our effective acne solutions at Aesthetica Veda. We go beyond the surface, offering treatments for scars, pigmentation, and more to ensure your skin..."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Read More"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/65e81085e16fb.webp",
+    "alt": "Winter Proofing your hair: Essential care for cold weather.",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Winter Proofing your hair: Essential care for cold weather"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Winter can be rough on your hair, but don’t worry. We have got some tips to keep your looks looking fabulous all season long."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Even people with the healthiest of hair have their set..."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Read More"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/65e810471d700.webp",
+    "alt": "Top myths and facts regarding PRP therapy for hair loss",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Top myths and facts regarding PRP therapy for hair loss"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Are you considering PRP (Platelet-Rich Plasma) treatment for hair loss but caught up in myths and misinformation? Let's set the record straight and provide clarity on some common misconceptions..."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Read More"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/assets/img/logo/fl.webp",
+    "alt": "logoss",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Envisioning to provide comprehensive Skin, Hair, Body and Dental Aesthetic Care"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "CONTACT US"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "Whitefield Clinic"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "222/220/A, 2nd Floor, Above BMW Deutsche Motoren Showroom, Opposite Sheraton Grand Whitefield Main Road, Sadaramangala, KR Puram Hobli Bengaluru, Karnataka 560048"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "+91 6366789520"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "contact.blr@aestheticaveda.com"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "HRBR Layout Clinic"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "4M 403, 2nd floor, TRINE House, Kammanahalli Main Rd, HRBR Layout 3rd Block, HRBR Layout, Kalyan Nagar, Bengaluru, Karnataka 560043"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "+91-6366789521"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "contact.blr@aestheticaveda.com"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "Koramangala Clinic"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Docube Healthcare, Suite 6&7, Sulochana Building, 365, 2nd Floor, 1st Cross Rd, 3rd Block, Koramangala, Bengaluru, Karnataka 560034"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "+91-6366789522"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "contact.blr@aestheticaveda.com"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "SOCIAL MEDIA"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/assets/img/twitter_1.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Disclaimer"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "The content published on website is for creating awareness and educating purposes only. This shall not be considered as a substitute for professional advice or prescription. The results mentioned on the website may vary from person to person as each case is different."
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "© Copyright Aesthetica Veda. All Rights Reserved"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Powered by"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Telco Communications India Pvt.Ltd"
+   },
+   {
+    "tag": "h5",
+    "aid": "",
+    "text": "BOOK AN APPOINTMENT"
+   },
+   {
+    "tag": "button",
+    "aid": "",
+    "text": "×"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Name"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Phone"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Reason"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "--Select Reason--"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Appointment"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Query"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Feedback"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Refer a Patient"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Message"
+   },
+   {
+    "tag": "button",
+    "aid": "",
+    "text": "Appointment"
+   }
+  ]
+ },
+ "/careers": {
+  "path": "/careers",
+  "snapshot": "cached",
+  "source_url": "https://aestheticaveda.com/careers",
+  "archive_url": "https://web.archive.org/web/cached/https://aestheticaveda.com/careers",
+  "html_sha256": "d384835928fdb554a6e8073449468fca7b86c1af995d40d95f69d997ba431bea",
+  "doc_title": "Aesthetica Veda - Services",
+  "meta_description": null,
+  "blocks": [
+   {
+    "tag": "h1",
+    "aid": "",
+    "text": "Careers"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Name"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "*"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Phone Number"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "*"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Email Address"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "*"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Position"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "*"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Experience"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "*"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Upload CV"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "*"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Message"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "*"
+   },
+   {
+    "tag": "button",
+    "aid": "",
+    "text": "Submit"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/assets/img/logo/fl.webp",
+    "alt": "logoss",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Envisioning to provide comprehensive Skin, Hair, Body and Dental Aesthetic Care"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "CONTACT US"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "Whitefield Clinic"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "222/220/A, 2nd Floor, Above BMW Deutsche Motoren Showroom, Opposite Sheraton Grand Whitefield Main Road, Sadaramangala, KR Puram Hobli Bengaluru, Karnataka 560048"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "+91 6366789520"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "contact.blr@aestheticaveda.com"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "HRBR Layout Clinic"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "4M 403, 2nd floor, TRINE House, Kammanahalli Main Rd, HRBR Layout 3rd Block, HRBR Layout, Kalyan Nagar, Bengaluru, Karnataka 560043"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "+91-6366789521"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "contact.blr@aestheticaveda.com"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "Koramangala Clinic"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Docube Healthcare, Suite 6&7, Sulochana Building, 365, 2nd Floor, 1st Cross Rd, 3rd Block, Koramangala, Bengaluru, Karnataka 560034"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "+91-6366789522"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "contact.blr@aestheticaveda.com"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "SOCIAL MEDIA"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/assets/img/twitter_1.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Disclaimer"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "The content published on website is for creating awareness and educating purposes only. This shall not be considered as a substitute for professional advice or prescription. The results mentioned on the website may vary from person to person as each case is different."
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "© Copyright Aesthetica Veda. All Rights Reserved"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Powered by"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Telco Communications India Pvt.Ltd"
+   },
+   {
+    "tag": "h5",
+    "aid": "",
+    "text": "BOOK AN APPOINTMENT"
+   },
+   {
+    "tag": "button",
+    "aid": "",
+    "text": "×"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Name"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Phone"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Reason"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "--Select Reason--"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Appointment"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Query"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Feedback"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Refer a Patient"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Message"
+   },
+   {
+    "tag": "button",
+    "aid": "",
+    "text": "Appointment"
+   }
+  ]
+ },
+ "/aboutus": {
+  "path": "/aboutus",
+  "snapshot": "cached",
+  "source_url": "https://aestheticaveda.com/aboutus",
+  "archive_url": "https://web.archive.org/web/cached/https://aestheticaveda.com/aboutus",
+  "html_sha256": "d4cc2d75d8bbdc4196bd0c9dee04e2f3d2787d1d180a7244cbfaebaea5b5af47",
+  "doc_title": "Aesthetica Veda - Our Team",
+  "meta_description": null,
+  "blocks": [
+   {
+    "tag": "h1",
+    "aid": "",
+    "text": "Our Team"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "We are a team of highly experienced professionals with a vision to provide comprehensive aesthetic services including skin, hair, body, dental care and includes medispa."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Sreelalitha V"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS, DVL, Fellowship NSC (Singapore) Consultant Dermatologist"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Sreelalitha is a board-certified dermatologist with 6years of experience. Post Graduated from JJMMC in Dermatology followed by fellowship (FRGUHS) in Aesthetic Dermatology. Completed Fellowship training in Advanced Cosmetic and Dermatosurgical procedures from National Skin Centre (NSC), Singapore. In addition to clinical work, she has an interest in academics, having presented many scientific papers in regional and national conferences and publications in national and international journals. She is well versed to deal with all aspects of aesthetic dermatology thereby improving the quality of skincare as well as lifestyle for her patient."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273097263b3d95cb78d2.Dr Sreelalitha.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aadb5cda72.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Sreelalitha V"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS, DVL, Fellowship NSC (Singapore) Consultant Dermatologist"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aadb5cda72.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Sreelalitha is a board-certified dermatologist with 6years of experience. Post Graduated from JJMMC in Dermatology followed by fellowship (FRGUHS) in Aesthetic Dermatology. Completed Fellowship training in Advanced Cosmetic and Dermatosurgical procedures from National Skin Centre (NSC), Singapore. In addition to clinical work, she has an interest in academics, having presented many scientific papers in regional and national conferences and publications in national and international journals. She is well versed to deal with all aspects of aesthetic dermatology thereby improving the quality of skincare as well as lifestyle for her patient."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273097263b3d95cb78d2.Dr Sreelalitha.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/641c127583aca.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Sushmitha E S"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS, MD (DLV), FRGUHS (Dermatosurgery & Hair Transplant Surgery)"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Sushmitha E S is a board-certified Dermatologist from Bangalore with 8 years of experience. She has completed her post-graduation from JJMMC in Dermatology. She did her fellowship in Dermatosurgery and Hair Transplant Surgery from the prestigious Bangalore Medical College. With an experience of more than 250-300 patients/day, she has comprehensive diagnostic and procedural skills. Having interest in academics, she worked as an Assistant Professor in RRMCH in Bangalore. She has presented many scientific papers in regional, National and International conferences. She is also involved in many research activities. She has many papers and chapter publications in National and International Journals/Books. She has also contributed in PG entrance books."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She is known for her expertise in the management of all aspects of Clinical Dermatology, Aesthetic Dermatology and Dermatosurgical interventions for Vitiligo, Acne and Hair Transplantation etc. to name a few."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She has been awarded with International young scientist award in 2022."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She is also a member of Bangalore Dermatology Society, IADVL and ACSI."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/641c3f6e70682.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Sushmitha E S"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS, MD (DLV), FRGUHS (Dermatosurgery & Hair Transplant Surgery)"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/641c127583aca.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Sushmitha E S is a board-certified Dermatologist from Bangalore with 8 years of experience. She has completed her post-graduation from JJMMC in Dermatology. She did her fellowship in Dermatosurgery and Hair Transplant Surgery from the prestigious Bangalore Medical College. With an experience of more than 250-300 patients/day, she has comprehensive diagnostic and procedural skills. Having interest in academics, she worked as an Assistant Professor in RRMCH in Bangalore. She has presented many scientific papers in regional, National and International conferences. She is also involved in many research activities. She has many papers and chapter publications in National and International Journals/Books. She has also contributed in PG entrance books."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She is known for her expertise in the management of all aspects of Clinical Dermatology, Aesthetic Dermatology and Dermatosurgical interventions for Vitiligo, Acne and Hair Transplantation etc. to name a few."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She has been awarded with International young scientist award in 2022."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She is also a member of Bangalore Dermatology Society, IADVL and ACSI."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/641c3f6e70682.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Sukesh MS"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS MD(DVL),DNB(Dermotology & Venereology) Consultant Dermatologist and Hair Transplant Surgeon"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Sukesh MS is an internationally reputed Dermato-trichologist with a double Masters degree - MD - Dermatology and DNB (Dermatology & Venereology) from prestigious Lokmanya Tilak Municipal Medical College and General Hospital, Mumbai and IADVL Training Fellowship in Lasers From India's Best Institute at AIIMS, New Delhi . He also has obtained International Society of Dermatology Scholarship Training under world's leading hair specialist Dr Lidia Rudnika at Warsaw University, Poland (The only Indian Dermatologist till date to obtain Fellowship under her). He has been the recipient of various scholarships like European Academy of Dermatology (Prague), American Academy of Dermatology (New York), European Hair Research Society (Spain), World Congress of Dermatology (Canada) & World Congress of Dermoscopy (Greece)."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "He is an author on various chapters on Skin and Hair for many national and international textbooks and a regular invited faculty/ speaker at various national and international conferences. He is a member of various international Dermatology, Trichology and Hair Transplant Societies."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273105163b3d9abd51a8.Dr Sukesh MS1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640b02e9935f3.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Sukesh MS"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS MD(DVL),DNB(Dermotology & Venereology) Consultant Dermatologist and Hair Transplant Surgeon"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640b02e9935f3.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Sukesh MS is an internationally reputed Dermato-trichologist with a double Masters degree - MD - Dermatology and DNB (Dermatology & Venereology) from prestigious Lokmanya Tilak Municipal Medical College and General Hospital, Mumbai and IADVL Training Fellowship in Lasers From India's Best Institute at AIIMS, New Delhi . He also has obtained International Society of Dermatology Scholarship Training under world's leading hair specialist Dr Lidia Rudnika at Warsaw University, Poland (The only Indian Dermatologist till date to obtain Fellowship under her). He has been the recipient of various scholarships like European Academy of Dermatology (Prague), American Academy of Dermatology (New York), European Hair Research Society (Spain), World Congress of Dermatology (Canada) & World Congress of Dermoscopy (Greece)."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "He is an author on various chapters on Skin and Hair for many national and international textbooks and a regular invited faculty/ speaker at various national and international conferences. He is a member of various international Dermatology, Trichology and Hair Transplant Societies."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273105163b3d9abd51a8.Dr Sukesh MS1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aad5ac1c1d.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Parikshith HM"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "BDS, MDS, Dental Surgeon Consultant Periodontist & Implantologist Clinical Coordinator"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Parikshith is a Dental surgeon with an overall experience of 6 years. He completed BDS from M S Ramaiah Dental College and Hospital in the year 2015. He then completed MDS in the branch of Periodontics and Implantology from Coorg Institute of Dental Sciences in the year 2021. Previously he has also also worked in a private clinic in Bangalore from 2016 to 2018. He has expertise in Periodontal flap surgery, Dental implant placement, Laser assisted periodontal surgeries, Periodontal aesthetic treatments including depigmentation of gingiva, gingivectomy and crown lengthening, Mucogingival surgeries & Regenerative periodontal surgeries."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273118663b3da320209f.Dr Parikshith HM1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Parikshith HM"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "BDS, MDS, Dental Surgeon Consultant Periodontist & Implantologist Clinical Coordinator"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aad5ac1c1d.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Parikshith is a Dental surgeon with an overall experience of 6 years. He completed BDS from M S Ramaiah Dental College and Hospital in the year 2015. He then completed MDS in the branch of Periodontics and Implantology from Coorg Institute of Dental Sciences in the year 2021. Previously he has also also worked in a private clinic in Bangalore from 2016 to 2018. He has expertise in Periodontal flap surgery, Dental implant placement, Laser assisted periodontal surgeries, Periodontal aesthetic treatments including depigmentation of gingiva, gingivectomy and crown lengthening, Mucogingival surgeries & Regenerative periodontal surgeries."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273118663b3da320209f.Dr Parikshith HM1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Vybhav Deraje"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Consultant Craniofacial & Plastic Surgeon"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Vybhav Deraje is a national board-certified plastic surgeon with multiple fellowships in UK and Australia. After his plastic surgery training in India, he underwent an international fellowship in Breast reconstruction at Queen Victoria Hospital, East Grinstead, UK. Following this, he completed a Craniofacial Fellowship at the world-renowned Australian Craniofacial Unit, Adelaide, Australia. Dr. Vybhav Deraje has a keen interest in Cosmetic surgery with special expertise in Rhinoplasty, Breast augmentation, Breast lift, Breast reduction, Mommy Makeover, Tummy tuck, and liposuction surgeries. In addition to his role at Aesthetica Veda, Dr. Vybhav works at Sakra World Hospital as a Consultant Craniofacial & Plastic surgeon."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273129663b3daa07488d.Dr. Vybhav Deraje1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aad1c1f5ad.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Vybhav Deraje"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Consultant Craniofacial & Plastic Surgeon"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aad1c1f5ad.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Vybhav Deraje is a national board-certified plastic surgeon with multiple fellowships in UK and Australia. After his plastic surgery training in India, he underwent an international fellowship in Breast reconstruction at Queen Victoria Hospital, East Grinstead, UK. Following this, he completed a Craniofacial Fellowship at the world-renowned Australian Craniofacial Unit, Adelaide, Australia. Dr. Vybhav Deraje has a keen interest in Cosmetic surgery with special expertise in Rhinoplasty, Breast augmentation, Breast lift, Breast reduction, Mommy Makeover, Tummy tuck, and liposuction surgeries. In addition to his role at Aesthetica Veda, Dr. Vybhav works at Sakra World Hospital as a Consultant Craniofacial & Plastic surgeon."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273129663b3daa07488d.Dr. Vybhav Deraje1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aace856c86.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Sanjog Sharma"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS, MS Consultant - DNB Plastic Surgery"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Sanjog Sharma is a Board Certified Plastic Surgeon, Associate Consultant- Plastic and Reconstructive Surgery. Following his undergraduate training (MBBS) at Sikkim Manipal Institute of Medical Science, Gangtok, Dr. Sanjog did his MS in General Surgery from Kasturba Medical College, Mangalore. Following this, he did his DNB Plastic Surgery at Maulana Azad Medical College and associated Lok Nayak Hospital, New Delhi. On successful completion, he went on to the prestigious All India Institute of Medical Science, New Delhi for his registrar ship. He has a special interest in cosmetic surgery involving the trunk including breast augmentation and abdominoplasty."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273135663b3dadc988a2.Dr. Sanjog Sharma1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Sanjog Sharma"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS, MS Consultant - DNB Plastic Surgery"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aace856c86.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Sanjog Sharma is a Board Certified Plastic Surgeon, Associate Consultant- Plastic and Reconstructive Surgery. Following his undergraduate training (MBBS) at Sikkim Manipal Institute of Medical Science, Gangtok, Dr. Sanjog did his MS in General Surgery from Kasturba Medical College, Mangalore. Following this, he did his DNB Plastic Surgery at Maulana Azad Medical College and associated Lok Nayak Hospital, New Delhi. On successful completion, he went on to the prestigious All India Institute of Medical Science, New Delhi for his registrar ship. He has a special interest in cosmetic surgery involving the trunk including breast augmentation and abdominoplasty."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273135663b3dadc988a2.Dr. Sanjog Sharma1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Arti Sharma"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Consultant - Woman Health and Cosmetic Gynaecology"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Arti Sharma is a board-certified gynaecologist having done her medical graduation from Kasturba Medical College, Manipal University. Following her graduation, she pursued her passion for woman's health by specialising in Obstetrics and Gynaecology from Diplomate in National Board, New Delhi. Furthering her skill she pursued registrarship in hospital-like ESI, Okhla, New Delhi, Fortis, New Delhi and Sakra World Hospital, Bangalore."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Her interest in cosmetic gynaecology includes Hymenoplasty, Vaginoplasty, Labiaplasty, Hoodectomy and Monsplasty."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273140463b3db0c890a7.Dr Arti Sharma1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aac99ee683.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Arti Sharma"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Consultant - Woman Health and Cosmetic Gynaecology"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aac99ee683.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Arti Sharma is a board-certified gynaecologist having done her medical graduation from Kasturba Medical College, Manipal University. Following her graduation, she pursued her passion for woman's health by specialising in Obstetrics and Gynaecology from Diplomate in National Board, New Delhi. Furthering her skill she pursued registrarship in hospital-like ESI, Okhla, New Delhi, Fortis, New Delhi and Sakra World Hospital, Bangalore."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Her interest in cosmetic gynaecology includes Hymenoplasty, Vaginoplasty, Labiaplasty, Hoodectomy and Monsplasty."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273140463b3db0c890a7.Dr Arti Sharma1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aac70e14a5.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Esha Singh"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "BDS MDS(Orthodontics) Consultant - Orthodontics & Dentofacial Orthopaedic Surgery"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Esha Singh is an Orthodontist and Dentofacial Orthopaedic Surgeon. She is dedicated and energetic with experience in providing skilled dental treatment. In depth knowledge of providing patient with complete evaluation and treatment planning. She is focused on patient comfort, proper oral hygiene, treatment and preventative care management and has successfully treated complex cases involving severe malocclusions including dentofacial growth discrepancies and early functional appliance treatment of developing skeletal malocclusion. Dr. Esha Singh is also certified and specialized in INVISALIGN treatment for orthodontic corrections. She is one of the few orthodontists specialized in INVISALIGN ALIGNERS in Bangalore."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273148963b3db61b2052.Dr Esha Singh1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Esha Singh"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "BDS MDS(Orthodontics) Consultant - Orthodontics & Dentofacial Orthopaedic Surgery"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aac70e14a5.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Esha Singh is an Orthodontist and Dentofacial Orthopaedic Surgeon. She is dedicated and energetic with experience in providing skilled dental treatment. In depth knowledge of providing patient with complete evaluation and treatment planning. She is focused on patient comfort, proper oral hygiene, treatment and preventative care management and has successfully treated complex cases involving severe malocclusions including dentofacial growth discrepancies and early functional appliance treatment of developing skeletal malocclusion. Dr. Esha Singh is also certified and specialized in INVISALIGN treatment for orthodontic corrections. She is one of the few orthodontists specialized in INVISALIGN ALIGNERS in Bangalore."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273148963b3db61b2052.Dr Esha Singh1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Dipesh Rao"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS, MDS, FIBCSOMS Consultant Maxillofacial Surgeon"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Dipesh Rao is a dually qualified Maxillofacial surgeon and graduated from the Maharashtra University of Health Sciences for Dentistry and the Rajiv Gandhi University of Health Sciences for Medicine."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "He did his Maxillofacial Surgical training from SDM, Dharwad having been awarded the Dr Veerendra Hegde award for academic excellence. Following his Maxillofacial training, he completed a one-year Cleft lip and Palate fellowship at the Bhagwan Mahaveer Jain Hospital in 2010-11."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "He completed his Paediatric Maxillofacial fellowship at the Royal Children's Hospital, Melbourne. He furthered his training by pursuing a Royal College of Surgery supported fellowship at the Oxford Craniofacial Unit."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Rao's spectrum of work includes cleft lip and palate deformity, syndromic and non-syndromic craniosynostosis (fusion of skull growing lines), complex facial deformity requiring orthognathic correction and distraction osteogenesis and facial cosmetic procedures."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273154063b3db944b51a.165623947962b835779eb27.Dipesh s.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640b02bf2cc91.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Dipesh Rao"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MBBS, MDS, FIBCSOMS Consultant Maxillofacial Surgeon"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640b02bf2cc91.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Dipesh Rao is a dually qualified Maxillofacial surgeon and graduated from the Maharashtra University of Health Sciences for Dentistry and the Rajiv Gandhi University of Health Sciences for Medicine."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "He did his Maxillofacial Surgical training from SDM, Dharwad having been awarded the Dr Veerendra Hegde award for academic excellence. Following his Maxillofacial training, he completed a one-year Cleft lip and Palate fellowship at the Bhagwan Mahaveer Jain Hospital in 2010-11."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "He completed his Paediatric Maxillofacial fellowship at the Royal Children's Hospital, Melbourne. He furthered his training by pursuing a Royal College of Surgery supported fellowship at the Oxford Craniofacial Unit."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Rao's spectrum of work includes cleft lip and palate deformity, syndromic and non-syndromic craniosynostosis (fusion of skull growing lines), complex facial deformity requiring orthognathic correction and distraction osteogenesis and facial cosmetic procedures."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273154063b3db944b51a.165623947962b835779eb27.Dipesh s.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640b02966c19d.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Nishath Sabreen"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MDS, FHNS (Maxillofacial Oncology and Reconstructive Surgery)"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Nishath Sabreen is a versatile Maxillofacial and Head & Neck surgeon. She finished her post-graduation from Vydehi institute of dental sciences and did her 3 years of fellowship in oral cancer and reconstructive surgery from Sri. Devaraj Urs Medical College, Kolar."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Her areas of expertise are in Facial surgeries, Complex facial trauma, Facial deformities, TMJ surgeries, correction of jaws, Oral cancer surgeries, Facial asymmetry and Salivary gland surgeries."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273160763b3dbd70c736.Dr Nishath Sabreen.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Nishath Sabreen"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MDS, FHNS (Maxillofacial Oncology and Reconstructive Surgery)"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640b02966c19d.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Nishath Sabreen is a versatile Maxillofacial and Head & Neck surgeon. She finished her post-graduation from Vydehi institute of dental sciences and did her 3 years of fellowship in oral cancer and reconstructive surgery from Sri. Devaraj Urs Medical College, Kolar."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Her areas of expertise are in Facial surgeries, Complex facial trauma, Facial deformities, TMJ surgeries, correction of jaws, Oral cancer surgeries, Facial asymmetry and Salivary gland surgeries."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273160763b3dbd70c736.Dr Nishath Sabreen.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Abhinav Anil Kumar"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MDS, FICOI (USA)"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Abhinav Anil Kumar is a committed maxillofacial surgeon with special interest in oral surgery, oral implantology & complex maxillofacial trauma. He is an affable individual available for emergent & non-emergent oral surgical procedures. He specializes in managing oral and maxillofacial surgery in patients with cardiac disease, renal disease and other complex medical conditions, and is associated with prestigious hospitals like Rangadore memorial hospital and Trustwell Hospitals, Bangalore."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273164963b3dc01dc1db.Dr. Abhinav Anil Kumar.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aab9ad8ff3.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Abhinav Anil Kumar"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MDS, FICOI (USA)"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aab9ad8ff3.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Abhinav Anil Kumar is a committed maxillofacial surgeon with special interest in oral surgery, oral implantology & complex maxillofacial trauma. He is an affable individual available for emergent & non-emergent oral surgical procedures. He specializes in managing oral and maxillofacial surgery in patients with cardiac disease, renal disease and other complex medical conditions, and is associated with prestigious hospitals like Rangadore memorial hospital and Trustwell Hospitals, Bangalore."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273164963b3dc01dc1db.Dr. Abhinav Anil Kumar.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aab6a25fa1.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Geethanjali P."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "B.D.S., M.D.S., (PGDFAO)."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Consultant Oral and maxillofacial Prosthodontist and Oral Implantologist. She has completed under-graduation from M.S.Ramiah Dental college, Bengaluru and post-graduation from K.V.G dental college Sullia, obtained 1st rank in the RGUHS 2020 and a gold medal awardee with 3 years of experience in the clinical practice. She has many awards and publications under her belt. She's specialised in Complete dentures (conventional and unconventional), removable dentures, smile designing, implant dentistry, maxillofacial prosthesis, management of TMD's and full mouth rehabilitation."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She's a consultant in and around Bangalore providing friendly and quality dental care to all her patients."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273169963b3dc33aad42.geetanjali.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Geethanjali P."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "B.D.S., M.D.S., (PGDFAO)."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aab6a25fa1.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Consultant Oral and maxillofacial Prosthodontist and Oral Implantologist. She has completed under-graduation from M.S.Ramiah Dental college, Bengaluru and post-graduation from K.V.G dental college Sullia, obtained 1st rank in the RGUHS 2020 and a gold medal awardee with 3 years of experience in the clinical practice. She has many awards and publications under her belt. She's specialised in Complete dentures (conventional and unconventional), removable dentures, smile designing, implant dentistry, maxillofacial prosthesis, management of TMD's and full mouth rehabilitation."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She's a consultant in and around Bangalore providing friendly and quality dental care to all her patients."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273169963b3dc33aad42.geetanjali.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Athira"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "BDS, MDS (Prosthodontics, Crown and Bridge and Implantology)"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Athira is a Prosthodontist and Implantologist. Following her graduation from M S Ramaiah Dental College, she completed her post-graduation in Prosthodontics, Crown and bridge and Implantology, from AJ Institute of Dental Sciences, Mangalore. She has specialized training in complete and removable dentures, implants, crowns and bridges, esthetic corrections, full mouth rehabilitations and TMJ disorders."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273175663b3dc6c48a46.Athira.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640b0318689e3.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr. Athira"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "BDS, MDS (Prosthodontics, Crown and Bridge and Implantology)"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640b0318689e3.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Athira is a Prosthodontist and Implantologist. Following her graduation from M S Ramaiah Dental College, she completed her post-graduation in Prosthodontics, Crown and bridge and Implantology, from AJ Institute of Dental Sciences, Mangalore. She has specialized training in complete and removable dentures, implants, crowns and bridges, esthetic corrections, full mouth rehabilitations and TMJ disorders."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273175663b3dc6c48a46.Athira.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aaab06a4cf.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Apoorva Gudadhe"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Apoorva Gudadhe is a Pediatric Dentist rendering dental health services and creating beautiful smiles for the little ones. She is skilled to perform treatment on uncooperative children with compassion and patience. She has keen interest in treating special children and medically compromised children under General Anaesthesia. She has expertise in performing all preventive procedures with an utmost care on issues that children may develop during various phases of childhood."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273179563b3dc93c757a.Dr Apoorva Gudadhe1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Apoorva Gudadhe"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aaab06a4cf.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Apoorva Gudadhe is a Pediatric Dentist rendering dental health services and creating beautiful smiles for the little ones. She is skilled to perform treatment on uncooperative children with compassion and patience. She has keen interest in treating special children and medically compromised children under General Anaesthesia. She has expertise in performing all preventive procedures with an utmost care on issues that children may develop during various phases of childhood."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273179563b3dc93c757a.Dr Apoorva Gudadhe1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Niveditha S"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MDS, Conservative Dentistry and Endodontics"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Having completed her under-graduation from M.S Ramaiah Dental College, Bangalore. She went on to obtain her Master's from M.R Ambedkar Dental College, Bangalore specializing in Endodontics and Aesthetic dentistry."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Having many awards and publications under her belt, Dr Niveditha specializes in painless single visit Root canal treatment."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She is a consultant in and around Bangalore providing relief from toothache and quality Healthcare to all her patients."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273182563b3dcb196f8c.Dr Niveditha.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aaa6a19028.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Niveditha S"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "MDS, Conservative Dentistry and Endodontics"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aaa6a19028.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Having completed her under-graduation from M.S Ramaiah Dental College, Bangalore. She went on to obtain her Master's from M.R Ambedkar Dental College, Bangalore specializing in Endodontics and Aesthetic dentistry."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Having many awards and publications under her belt, Dr Niveditha specializes in painless single visit Root canal treatment."
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "She is a consultant in and around Bangalore providing relief from toothache and quality Healthcare to all her patients."
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273182563b3dcb196f8c.Dr Niveditha.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aa9bf3e088.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Shreya Singh"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "BDS, MDS (Conservative Dentistry & Endodontics)"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Shreya Singh is an endodontics with a special interest in Root Canal Treatment, Post & Core Build-ups, Regenerative Endodontics & Crowns. Having done her graduation and post-graduation from Saraswati Dental College and Hospital, Lucknow she has developed proficiency in performing Root Canal Treatment, Post & Core Build-ups, Regenerative Endodontics & Crowns. Having good communication skills she has excellent diagnostic skills using clinical knowledge. Her inclination towards academics is seen in the various literature she has published"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273185463b3dcce8ca23.Dr Shreya Singh1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Shreya Singh"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "BDS, MDS (Conservative Dentistry & Endodontics)"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/640aa9bf3e088.webp",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Dr Shreya Singh is an endodontics with a special interest in Root Canal Treatment, Post & Core Build-ups, Regenerative Endodontics & Crowns. Having done her graduation and post-graduation from Saraswati Dental College and Hospital, Lucknow she has developed proficiency in performing Root Canal Treatment, Post & Core Build-ups, Regenerative Endodontics & Crowns. Having good communication skills she has excellent diagnostic skills using clinical knowledge. Her inclination towards academics is seen in the various literature she has published"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/167273185463b3dcce8ca23.Dr Shreya Singh1.jpg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "h2",
+    "aid": "",
+    "text": "Our Affiliations"
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/6216216e88b07.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/621621603810d.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/62162143de5ec.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/621621370897b.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/6216201c579b5.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/62161ff896f05.png",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/uploads/images/62457e3a759d2.jpeg",
+    "alt": "",
+    "aid": ""
+   },
+   {
+    "tag": "img",
+    "src": "https://aestheticaveda.com/public/assets/img/logo/fl.png",
+    "alt": "logoss",
+    "aid": ""
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Envisioning to provide comprehensive Skin, Hair, Body and Dental Aesthetic Care"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "CONTACT US"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "Whitefield Clinic"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "222/220/A, 2nd Floor, Above BMW Deutsche Motoren Showroom, Opposite Sheraton Grand Whitefield Main Road, Sadaramangala, KR Puram Hobli Bengaluru, Karnataka 560048"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "+91 6366789520"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "contact.blr@aestheticaveda.com"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "HRBR Layout Clinic"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "4M 403, 2nd floor, TRINE House, Kammanahalli Main Rd, HRBR Layout 3rd Block, HRBR Layout, Kalyan Nagar, Bengaluru, Karnataka 560043"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "+91-6366789521"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "contact.blr@aestheticaveda.com"
+   },
+   {
+    "tag": "h4",
+    "aid": "",
+    "text": "SOCIAL MEDIA"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "Disclaimer"
+   },
+   {
+    "tag": "p",
+    "aid": "",
+    "text": "The content published on website is for creating awareness and educating purposes only. This shall not be considered as a substitute for professional advice or prescription. The results mentioned on the website may vary from person to person as each case is different."
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "© Copyright"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Aesthetica Veda"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "All Rights Reserved"
+   },
+   {
+    "tag": "h5",
+    "aid": "",
+    "text": "BOOK AN APPOINTMENT"
+   },
+   {
+    "tag": "button",
+    "aid": "",
+    "text": "×"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Name"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Phone"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Reason"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "--Select Reason--"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Appointment"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Query"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Feedback"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Refer a Patient"
+   },
+   {
+    "tag": "div",
+    "aid": "",
+    "text": "Message"
+   },
+   {
+    "tag": "button",
+    "aid": "",
+    "text": "Appointment"
+   }
+  ]
+ }
+}

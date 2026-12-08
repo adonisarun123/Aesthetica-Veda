@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+/*
+ * Aesthetica Veda brand tokens (PRD section 08). The palette is locked:
+ * deep olive #3F4633, button #606B4F, accent #788563, pale green #EBF8D9, white.
+ * Ink #151515 matches the production body text. Contrast fixes pair existing
+ * colours; no new shades are introduced.
+ */
+@theme {
+  --color-olive-deep: #3f4633;
+  --color-olive: #606b4f;
+  --color-sage: #788563;
+  --color-mint: #ebf8d9;
+  --color-ink: #151515;
+  --color-muted: #575757;
+  --color-line: #e2e2e2;
+
+  --font-serif: var(--font-crimson), Georgia, "Times New Roman", serif;
+
+  --container-content: 75rem; /* 1,200px */
+  --container-prose: 42rem;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem; /* in-page links land below the sticky header */
+  }
+  body {
+    background: #fff;
+    color: var(--color-ink);
+    font-family: var(--font-serif);
+    font-size: 1.125rem; /* 18px */
+    line-height: 1.55;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-olive-deep);
+    line-height: 1.16;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  a {
+    text-underline-offset: 0.18em;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-olive-deep);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  input,
+  select,
+  textarea,
+  button {
+    font: inherit;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: var(--container-content);
+    margin-inline: auto;
+    padding-inline: 1.125rem;
+  }
+  @media (min-width: 768px) {
+    .wrap {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  .eyebrow {
+    font-size: 0.875rem;
+    letter-spacing: 0.214em;
+    text-transform: uppercase;
+    color: var(--color-olive);
+  }
+
+  /* Rounded olive pill buttons, as on the production site. */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0.625rem 1.75rem;
+    border-radius: 48px;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+    cursor: pointer;
+  }
+  .btn-primary {
+    background: var(--color-olive);
+    color: #fff;
+    border: 2px solid var(--color-olive);
+  }
+  .btn-primary:hover {
+    background: var(--color-olive-deep);
+    border-color: var(--color-olive-deep);
+  }
+  .btn-outline {
+    background: #fff;
+    color: var(--color-olive-deep);
+    border: 2px solid var(--color-olive);
+  }
+  .btn-outline:hover {
+    background: var(--color-mint);
+  }
+
+  .link {
+    color: var(--color-olive-deep);
+    text-decoration: underline;
+    text-decoration-color: var(--color-sage);
+  }
+  .link:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  .prose-av {
+    max-width: 68ch;
+  }
+  .prose-av p + p {
+    margin-top: 1rem;
+  }
+  .prose-av ul {
+    list-style: disc;
+    padding-left: 1.4em;
+    margin-block: 0.75rem;
+  }
+  .prose-av li + li {
+    margin-top: 0.35rem;
+  }
+
+  .field-label {
+    display: block;
+    font-weight: 600;
+    color: var(--color-olive-deep);
+    margin-bottom: 0.35rem;
+  }
+  .field {
+    width: 100%;
+    min-height: 3rem;
+    border: 1px solid #8a8f80;
+    border-radius: 6px;
+    padding: 0.6rem 0.8rem;
+    font-size: 1.0625rem;
+    background: #fff;
+    color: var(--color-ink);
+  }
+  .field[aria-invalid="true"] {
+    border-color: #8b1d1d;
+    border-width: 2px;
+  }
+  .field-error {
+    color: #8b1d1d;
+    font-size: 1rem;
+    margin-top: 0.3rem;
+  }
+}
+
+/* Bottom action bar must respect safe-area insets (PRD section 10). */
+.safe-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
