@@ -34,6 +34,14 @@ npm run dev
 | `STAFF_USER`, `STAFF_PASSWORD` | Interim Basic auth for `/staff` and `/api/staff/*` |
 | `JOBS_SECRET` | Bearer token for `POST /api/jobs/dispatch` |
 | `RECEPTION_WEBHOOK_URL` | Optional. Chat webhook that receives "new request" alerts (no patient data) |
+| `SITE_INDEXABLE` | Set to `true` on production only at cutover. Until then every page is `noindex` and robots.txt disallows all |
+
+## Deployment
+
+Vercel project `aesthetica-veda` (team arun-mahendrans-projects), functions in `sin1` (Singapore) next to the Neon
+database. Production: https://aesthetica-veda.vercel.app. Deploy with `vercel deploy --prod`, or connect the GitHub
+repository in the Vercel dashboard for automatic deploys. Environment variables are set in the Vercel project, not in
+git. Preview deployments currently share the production database; give them a Neon branch before inviting testers.
 
 ## What is where
 
