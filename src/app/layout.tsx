@@ -25,6 +25,8 @@ export const metadata: Metadata = {
   applicationName: ORG_NAME,
   openGraph: { siteName: ORG_NAME, locale: "en_IN", type: "website" },
   formatDetection: { telephone: false },
+  // Pre-launch: keep every page out of search until SITE_INDEXABLE=true (see README).
+  robots: process.env.SITE_INDEXABLE === "true" ? undefined : { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
