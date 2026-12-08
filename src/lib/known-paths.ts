@@ -10,7 +10,7 @@ import { TEAM } from "../../content/team";
  */
 const ROOT_ROUTES = [
   "about", "blog", "careers", "clinics", "contact-us", "editorial-policy", "our-team",
-  "privacy-policy", "search", "shop", "staff", "terms-and-conditions", "f", "m", "api",
+  "patient-resources", "privacy-policy", "search", "shop", "staff", "terms-and-conditions", "f", "m", "api",
 ];
 
 export const KNOWN_ROOT = new Set([...ROOT_ROUTES, ...HUBS.map((h) => h.slug), ...TREATMENTS.map((t) => t.slug)]);

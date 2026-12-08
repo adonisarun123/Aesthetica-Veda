@@ -68,9 +68,10 @@ src/app/                 Routes (below)
 | `/our-team`, `/our-team/{slug}` | 11 published clinicians. Held people have no URL |
 | `/clinics`, `/clinics/{slug}` | Whitefield, HRBR Layout, Koramangala. Sarjapur Road is held |
 | `/blog`, `/f/{slug}` | Guides with category filter. Migrated guides are `noindex` until approved |
+| `/patient-resources` | Preparing for your visit: what to bring, what happens, questions to ask. Linked after a request |
 | `/contact-us#request` | Request form. Accepts `?clinic=`, `?treatment=`, `?clinician=` to preselect |
 | `/about`, `/careers`, `/privacy-policy`, `/terms-and-conditions`, `/editorial-policy` | Pages from the `pages` table |
-| `/search` | Internal search over names, legacy labels and synonyms ("nose job", "hair fall", "aligners") |
+| `/search` | Internal search over names, legacy labels and synonyms ("nose job", "hair fall", "aligners"), tolerant of small typos |
 | `/shop`, `/shop/ols/products/*`, `/m/*` | Closed-store notices, so legacy URLs still answer |
 | `/staff` | Request queue for reception (Basic auth) |
 | `/sitemap.xml`, `/robots.txt` | One sitemap; previews are disallowed in robots |

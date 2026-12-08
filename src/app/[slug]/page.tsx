@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqList, OnThisPage, Sections } from "@/components/Blocks";
 import { JsonLd } from "@/components/JsonLd";
-import { getBranches, getHub, getHubs, getPublishedTreatmentSlugs, getTreatment } from "@/lib/data";
+import { getArticles, getBranches, getHub, getHubs, getPublishedTreatmentSlugs, getTreatment } from "@/lib/data";
+import { CENTRAL_EMAIL } from "@/lib/site";
 import { displayDate, displayPhone } from "@/lib/format";
 import { breadcrumbs, graph, hubPage, treatmentPage } from "@/lib/schema-org";
 
@@ -72,7 +73,7 @@ async function HubView({ data }: { data: NonNullable<Awaited<ReturnType<typeof g
             <li key={t.slug}>
               <Link
                 href={`/${t.slug}`}
-                className="group flex h-full flex-col rounded-xl border border-line p-6 no-underline transition hover:border-olive hover:bg-mint/40"
+                className="card-lift group flex h-full flex-col rounded-2xl border border-line bg-white p-6 no-underline hover:border-olive"
               >
                 <h2 className="text-2xl">{t.name}</h2>
                 {t.summary ? <p className="mt-2 line-clamp-3 text-ink/85">{t.summary}</p> : null}
@@ -91,7 +92,8 @@ async function HubView({ data }: { data: NonNullable<Awaited<ReturnType<typeof g
 
 async function TreatmentView({ data }: { data: NonNullable<Awaited<ReturnType<typeof getTreatment>>> }) {
   const { treatment: t, hub, reviewer, offerings, related } = data;
-  const branches = await getBranches();
+  const [branches, articles] = await Promise.all([getBranches(), getArticles()]);
+  const guides = articles.filter((a) => a.category && (HUB_GUIDES[hub.slug] ?? []).includes(a.category)).slice(0, 3);
   const crumbs = [
     { name: "Home", path: "/" },
     { name: hub.name, path: `/${hub.slug}` },
@@ -121,10 +123,21 @@ async function TreatmentView({ data }: { data: NonNullable<Awaited<ReturnType<ty
             <Link href={`/contact-us?treatment=${t.slug}#request`} className="btn btn-primary">
               Request a consultation
             </Link>
-            <a href="#find-care" className="btn btn-outline">
-              Find a clinic
-            </a>
+            <button type="button" data-open-contact className="btn btn-outline">
+              Call a clinic
+            </button>
           </div>
+          <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-base text-olive-deep">
+            <li className="flex items-center gap-2">
+              <Dot /> {offerings.length ? `Offered at ${new Set(offerings.map((o) => o.branch.slug)).size} of our clinics` : `Ask at any of our ${branches.length} Bengaluru clinics`}
+            </li>
+            <li className="flex items-center gap-2">
+              <Dot /> Consultation with a {hub.slug === "dental" ? "dentist" : hub.slug === "plastic-surgery" ? "plastic surgeon" : "specialist"}
+            </li>
+            <li className="flex items-center gap-2">
+              <Dot /> Reception calls you back to confirm
+            </li>
+          </ul>
           {t.lastReviewed && reviewer?.slug ? (
             <p className="mt-6 text-base text-muted">
               Clinically reviewed by{" "}
@@ -180,9 +193,51 @@ async function TreatmentView({ data }: { data: NonNullable<Awaited<ReturnType<ty
             This page is general information and does not replace a consultation. Suitability, risks and results vary
             from person to person and are discussed with you by a clinician.
           </p>
+
+          {guides.length ? (
+            <section aria-labelledby="guides-h" className="mt-12">
+              <h2 id="guides-h" className="text-3xl">
+                Related guides
+              </h2>
+              <ul className="mt-5 grid gap-4 md:grid-cols-3">
+                {guides.map((g) => (
+                  <li key={g.slug}>
+                    <Link href={`/f/${g.slug}`} className="card-lift block h-full rounded-xl border border-line p-5 no-underline hover:border-olive">
+                      <p className="eyebrow">{g.category}</p>
+                      <p className="mt-2 text-xl font-semibold text-olive-deep">{g.title}</p>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
+
+          <p className="mt-10 text-base text-muted">
+            Spotted something wrong on this page?{" "}
+            <a
+              href={`mailto:${CENTRAL_EMAIL}?subject=${encodeURIComponent(`Correction: ${t.name} page`)}`}
+              className="underline"
+            >
+              Report an error
+            </a>
+            .
+          </p>
         </article>
 
         <aside className="space-y-6 lg:sticky lg:top-28 lg:self-start">
+          <div className="rounded-2xl bg-olive-deep p-6 text-white">
+            <p className="text-xs uppercase tracking-[0.2em] text-mint">Book a consultation</p>
+            <p className="mt-2 text-2xl font-semibold leading-tight text-white">Talk to a clinician about {t.name.toLowerCase()}</p>
+            <Link
+              href={`/contact-us?treatment=${t.slug}#request`}
+              className="btn mt-5 w-full border-2 border-white bg-white text-olive-deep hover:bg-mint"
+            >
+              Request a call back
+            </Link>
+            <button type="button" data-open-contact className="btn mt-2 w-full border-2 border-white/60 text-white hover:bg-white/10">
+              Call a clinic
+            </button>
+          </div>
           <OnThisPage items={index} />
           {related.length ? (
             <nav aria-label={`Other ${hub.name.toLowerCase()} treatments`} className="rounded-lg border border-line p-5">
@@ -205,6 +260,18 @@ async function TreatmentView({ data }: { data: NonNullable<Awaited<ReturnType<ty
       </div>
     </>
   );
+}
+
+/** Guide categories that belong with each treatment area. */
+const HUB_GUIDES: Record<string, string[]> = {
+  skin: ["acne", "skincare"],
+  hair: ["hair"],
+  dental: ["dental"],
+  "plastic-surgery": [],
+};
+
+function Dot() {
+  return <span aria-hidden className="inline-block h-1.5 w-1.5 rounded-full bg-sage" />;
 }
 
 /** The opening answer is shown in the page header; avoid repeating it below. */

@@ -57,6 +57,7 @@ export async function SiteFooter() {
             {[
               ["/our-team", "Our team"],
               ["/blog", "Patient guides"],
+              ["/patient-resources", "Preparing for your visit"],
               ["/careers", "Careers"],
               ["/editorial-policy", "Editorial policy"],
               ["/privacy-policy", "Privacy notice"],

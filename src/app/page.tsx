@@ -4,7 +4,7 @@ import { TREATMENTS } from "../../content/catalogue";
 import { JsonLd } from "@/components/JsonLd";
 import { YouTube } from "@/components/YouTube";
 import { getArticles, getBranches, getHubs, getProfessionals, getTreatmentsIndex } from "@/lib/data";
-import { displayDate, displayPhone } from "@/lib/format";
+import { directionsUrl, displayDate, displayPhone } from "@/lib/format";
 import { clinic, graph, organization, webPage, website } from "@/lib/schema-org";
 
 const FEATURED = TREATMENTS.filter((t) => t.featured)
@@ -47,12 +47,48 @@ export default async function Home() {
               <Link href="/contact-us#request" className="btn btn-primary">
                 Request a consultation
               </Link>
-              <Link href="/search" className="btn btn-outline">
-                Find a treatment
-              </Link>
+              <button type="button" data-open-contact className="btn btn-outline">
+                Call a clinic
+              </button>
             </div>
+            <form action="/search" role="search" className="mt-6 flex max-w-md items-center rounded-full border border-olive/40 bg-white pl-5 shadow-sm focus-within:border-olive">
+              <label htmlFor="home-q" className="sr-only">
+                Search treatments
+              </label>
+              <input
+                id="home-q"
+                name="q"
+                type="search"
+                placeholder="Search: hair fall, aligners, acne…"
+                className="min-h-12 w-full bg-transparent text-[1.0625rem] outline-none"
+                maxLength={80}
+                autoComplete="off"
+              />
+              <button className="m-1 grid h-10 w-10 shrink-0 place-items-center rounded-full bg-olive text-white" aria-label="Search">
+                <svg aria-hidden width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="M20 20l-3.5-3.5" />
+                </svg>
+              </button>
+            </form>
+            <dl className="mt-8 grid max-w-lg grid-cols-3 gap-4 border-t border-olive/20 pt-6">
+              {[
+                [String(branches.length), branches.length === 1 ? "Clinic" : "Clinics"],
+                [String(treatments.length), "Treatments"],
+                [String(team.length), "Clinicians"],
+              ].map(([n, l]) => (
+                <div key={l}>
+                  <dt className="sr-only">{l}</dt>
+                  <dd>
+                    <span className="block text-4xl font-semibold text-olive-deep">{n}</span>
+                    <span className="text-sm uppercase tracking-[0.18em] text-olive">{l}</span>
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </div>
           <div className="relative mx-auto w-full max-w-md md:max-w-none">
+            <div aria-hidden className="absolute inset-x-[8%] bottom-0 top-[12%] rounded-t-full bg-sage/25" />
             <Image
               src="/media/hero-portrait.png"
               alt=""
@@ -60,7 +96,7 @@ export default async function Home() {
               height={777}
               priority
               sizes="(min-width: 768px) 45vw, 90vw"
-              className="h-auto w-full"
+              className="relative h-auto w-full"
             />
           </div>
         </div>
@@ -77,7 +113,7 @@ export default async function Home() {
             <li key={f.label}>
               <Link
                 href={f.href}
-                className="group flex h-full flex-col rounded-xl border border-line p-6 no-underline transition hover:border-olive hover:bg-mint/40"
+                className="card-lift group flex h-full flex-col rounded-2xl border border-line bg-white p-6 no-underline hover:border-olive"
               >
                 <h3 className="text-2xl">{f.label}</h3>
                 <p className="mt-3 line-clamp-4 text-lg text-ink/85">{summaries.get(f.slug)}</p>
@@ -90,6 +126,39 @@ export default async function Home() {
         </ul>
       </section>
 
+      {/* How it works */}
+      <section aria-labelledby="how-h" className="border-y border-line bg-[#fafcf7]">
+        <div className="wrap py-16">
+          <p className="eyebrow">How it works</p>
+          <h2 id="how-h" className="mt-2 text-4xl">
+            From first question to consultation
+          </h2>
+          <ol className="mt-10 grid gap-8 md:grid-cols-3">
+            {[
+              ["Tell us what you need", "Send a short request online, choose a clinic or let us help you choose. It takes about a minute."],
+              ["Reception calls you", "Our team calls at the time you prefer, answers your questions and finds a slot with the right clinician."],
+              ["Meet your clinician", "Your consultation covers suitability, options, risks and costs before any treatment is planned."],
+            ].map(([h, p], i) => (
+              <li key={h} className="relative">
+                <span aria-hidden className="grid h-12 w-12 place-items-center rounded-full bg-olive text-xl font-semibold text-white">
+                  {i + 1}
+                </span>
+                <h3 className="mt-4 text-2xl">{h}</h3>
+                <p className="mt-2 text-ink/85">{p}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="mt-10 flex flex-wrap gap-3">
+            <Link href="/contact-us#request" className="btn btn-primary">
+              Start your request
+            </Link>
+            <Link href="/patient-resources" className="btn btn-outline">
+              Preparing for your visit
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Hubs */}
       <section aria-labelledby="hubs-h" className="bg-olive-deep py-16 text-white">
         <div className="wrap">
@@ -100,9 +169,10 @@ export default async function Home() {
             {hubs.map((h) => {
               const items = treatments.filter((t) => t.hubId === h.id);
               return (
-                <li key={h.slug} className="rounded-xl bg-white/[0.06] p-6 ring-1 ring-white/15">
-                  <h3 className="text-3xl text-white">
-                    <Link href={`/${h.slug}`} className="text-white underline decoration-white/40">
+                <li key={h.slug} className="flex flex-col rounded-2xl bg-white/[0.06] p-6 ring-1 ring-white/15 transition hover:bg-white/[0.1]">
+                  <p className="text-sm uppercase tracking-[0.2em] text-mint/80">{items.length} treatments</p>
+                  <h3 className="mt-1 text-3xl text-white">
+                    <Link href={`/${h.slug}`} className="text-white no-underline hover:underline">
                       {h.name}
                     </Link>
                   </h3>
@@ -114,6 +184,16 @@ export default async function Home() {
                       .join(" · ")}
                     {items.length > 6 ? ` and ${items.length - 6} more` : ""}
                   </p>
+                  <Link
+                    href={`/${h.slug}`}
+                    className="mt-5 inline-flex items-center gap-2 self-start text-sm uppercase tracking-[0.2em] text-white no-underline hover:underline"
+                    aria-label={`Explore ${h.name.toLowerCase()} treatments`}
+                  >
+                    Explore
+                    <svg aria-hidden width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </Link>
                 </li>
               );
             })}
@@ -160,7 +240,7 @@ export default async function Home() {
           </div>
           <ul className="mt-8 grid gap-5 md:grid-cols-3">
             {branches.map((b) => (
-              <li key={b.slug} className="flex flex-col rounded-xl bg-white p-6 shadow-sm">
+              <li key={b.slug} className="card-lift flex flex-col rounded-2xl bg-white p-6 shadow-sm">
                 <h3 className="text-2xl">{b.shortName}</h3>
                 <p className="mt-2 text-ink/85">
                   {[b.floor, b.streetAddress].filter(Boolean).join(", ")}, Bengaluru {b.postalCode}
@@ -169,6 +249,9 @@ export default async function Home() {
                   <Link href={`/clinics/${b.slug}`} className="link">
                     Clinic details
                   </Link>
+                  <a href={directionsUrl(b)} className="link" target="_blank" rel="noopener">
+                    Directions
+                  </a>
                   {b.phone ? (
                     <a href={`tel:${b.phone}`} className="link">
                       Call {displayPhone(b.phone)}
@@ -187,8 +270,8 @@ export default async function Home() {
           <h2 id="team-h" className="text-4xl">
             Meet our clinicians
           </h2>
-          <Link href="/our-team" className="link">
-            See the full team
+          <Link href="/our-team" className="btn btn-outline">
+            View all doctors
           </Link>
         </div>
         <ul className="mt-8 grid grid-cols-2 gap-5 md:grid-cols-4">
@@ -196,14 +279,16 @@ export default async function Home() {
             <li key={p.slug}>
               <Link href={`/our-team/${p.slug}`} className="group block no-underline">
                 {p.portrait ? (
-                  <Image
-                    src={p.portrait.src}
-                    alt={p.portrait.alt}
-                    width={400}
-                    height={400}
-                    sizes="(min-width: 768px) 22vw, 45vw"
-                    className="aspect-square w-full rounded-xl bg-mint object-cover object-top"
-                  />
+                  <div className="overflow-hidden rounded-2xl bg-mint">
+                    <Image
+                      src={p.portrait.src}
+                      alt={p.portrait.alt}
+                      width={400}
+                      height={500}
+                      sizes="(min-width: 768px) 22vw, 45vw"
+                      className="aspect-[4/5] w-full object-cover object-top transition duration-300 group-hover:scale-[1.03]"
+                    />
+                  </div>
                 ) : null}
                 <p className="mt-3 text-xl font-semibold text-olive-deep group-hover:underline">{p.name}</p>
                 <p className="text-base text-muted">{p.team}</p>
@@ -227,7 +312,7 @@ export default async function Home() {
             </div>
             <ul className="mt-8 grid gap-6 md:grid-cols-3">
               {articles.slice(0, 3).map((a) => (
-                <li key={a.slug}>
+                <li key={a.slug} className="rounded-2xl border border-line p-6">
                   <p className="eyebrow">{a.category}</p>
                   <h3 className="mt-2 text-2xl">
                     <Link href={`/f/${a.slug}`} className="text-olive-deep no-underline hover:underline">
@@ -253,6 +338,30 @@ export default async function Home() {
           </div>
         </section>
       ) : null}
+
+      {/* Closing call to action */}
+      <section aria-labelledby="cta-h" className="wrap py-16">
+        <div className="relative overflow-hidden rounded-3xl bg-olive-deep px-6 py-12 text-white md:px-12 md:py-14">
+          <div aria-hidden className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-sage/30" />
+          <div aria-hidden className="absolute -bottom-32 right-24 h-64 w-64 rounded-full bg-mint/10" />
+          <div className="relative max-w-2xl">
+            <h2 id="cta-h" className="text-4xl text-white md:text-5xl">
+              Ready to talk to a specialist?
+            </h2>
+            <p className="mt-4 text-xl text-white/85">
+              Send a request and our reception team will call you to arrange a consultation at the clinic that suits you.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link href="/contact-us#request" className="btn border-2 border-white bg-white text-olive-deep hover:bg-mint">
+                Request a consultation
+              </Link>
+              <button type="button" data-open-contact className="btn border-2 border-white/60 text-white hover:bg-white/10">
+                Call a clinic
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

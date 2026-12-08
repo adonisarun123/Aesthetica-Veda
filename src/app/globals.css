@@ -177,3 +177,45 @@
 .safe-bottom {
   padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
 }
+
+/* Clinic chooser: a bottom sheet on phones, a centred dialog on larger screens. */
+.sheet {
+  margin: auto auto 0;
+  width: 100%;
+  max-width: 34rem;
+  max-height: 88dvh;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 1.25rem 1.25rem 0 0;
+  background: #fff;
+  color: var(--color-ink);
+  padding-bottom: env(safe-area-inset-bottom);
+  box-shadow: 0 -20px 50px -20px rgba(0, 0, 0, 0.35);
+}
+.sheet[open] {
+  animation: sheet-up 0.22s ease-out;
+}
+.sheet::backdrop {
+  background: rgba(21, 21, 21, 0.45);
+}
+@media (min-width: 768px) {
+  .sheet {
+    margin: auto;
+    border-radius: 1.25rem;
+  }
+}
+@keyframes sheet-up {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+
+/* Gentle lift for clickable cards. */
+.card-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+.card-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px -18px rgba(63, 70, 51, 0.45);
+}

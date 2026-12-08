@@ -40,6 +40,10 @@ Treatment pages show "Clinically reviewed by" only once a reviewer and review da
 * No treatment has an offering (clinic, clinician, visit type) yet, so "Where to get this treatment" lists every
   clinic and asks reception to confirm. Add `offerings` rows to make it specific.
 
+* `/patient-resources` (preparing for your visit) is new practical copy. Confirm the "what to bring" list, the
+  photo ID request and "arrive a little early" with reception.
+* The "How it works" steps on the home page describe the call-back process. Confirm they match how reception works.
+
 ## 4. Guides (editor)
 
 5 of the 14 legacy guides were recovered from public archives and are live with `noindex`:

@@ -54,3 +54,27 @@ export function isoDate(d: Date | string | null) {
   if (!d) return undefined;
   return (typeof d === "string" ? new Date(d) : d).toISOString();
 }
+
+/** One-line postal address for a clinic, as printed on the previous site. */
+export function oneLineAddress(b: { floor: string | null; streetAddress: string; region: string; postalCode: string }) {
+  return `${b.floor ? `${b.floor}, ` : ""}${b.streetAddress}, Bengaluru, ${b.region} ${b.postalCode}`;
+}
+
+/** Directions link: the clinic's own map pin when known, otherwise a Google Maps address search. */
+export function directionsUrl(b: { mapUrl: string | null; name: string; streetAddress: string; postalCode: string }) {
+  if (b.mapUrl) return b.mapUrl;
+  const q = `${b.name}, ${b.streetAddress}, Bengaluru ${b.postalCode}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+}
+
+/** All seven days, Monday first, for clinic pages (PRD section 13). */
+export function weeklyHours(hours: { day: number; opens: string; closes: string }[]) {
+  return [1, 2, 3, 4, 5, 6, 0].map((d) => ({
+    day: DAY_NAMES[d],
+    time:
+      hours
+        .filter((h) => h.day === d)
+        .map((h) => `${displayTime(h.opens)} – ${displayTime(h.closes)}`)
+        .join(", ") || "Closed",
+  }));
+}

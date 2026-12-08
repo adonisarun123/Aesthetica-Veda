@@ -4,10 +4,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ClinicFacts } from "@/components/ClinicFacts";
+import { CopyButton } from "@/components/CopyButton";
 import { JsonLd } from "@/components/JsonLd";
 import { YouTube } from "@/components/YouTube";
 import { getBranch, getBranches, getHubs } from "@/lib/data";
-import { displayDate } from "@/lib/format";
+import { directionsUrl, displayDate, oneLineAddress, weeklyHours } from "@/lib/format";
 import { breadcrumbs, clinic, graph, webPage } from "@/lib/schema-org";
 
 export async function generateStaticParams() {
@@ -57,6 +58,9 @@ export default async function ClinicPage({ params }: PageProps<"/clinics/[slug]"
                 Call the clinic
               </a>
             ) : null}
+            <a href={directionsUrl(b)} className="btn btn-outline" target="_blank" rel="noopener">
+              Get directions
+            </a>
           </div>
         </div>
       </div>
@@ -69,6 +73,30 @@ export default async function ClinicPage({ params }: PageProps<"/clinics/[slug]"
           <div className="mt-5">
             <ClinicFacts b={b} />
           </div>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <CopyButton text={`Aesthetica Veda ${b.shortName}, ${oneLineAddress(b)}`} />
+            <a href={directionsUrl(b)} className="btn btn-outline" target="_blank" rel="noopener">
+              Open in Maps
+            </a>
+          </div>
+          {b.hours.length ? (
+            <div className="mt-8 max-w-md">
+              <h3 className="text-2xl">Opening hours</h3>
+              <table className="mt-3 w-full text-left">
+                <caption className="sr-only">Opening hours for each day of the week</caption>
+                <tbody className="divide-y divide-line">
+                  {weeklyHours(b.hours).map((r) => (
+                    <tr key={r.day}>
+                      <th scope="row" className="py-2 pr-4 font-normal">
+                        {r.day}
+                      </th>
+                      <td className="py-2 text-right">{r.time}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : null}
           {exceptions.length ? (
             <div className="mt-6 rounded-lg border-l-4 border-sage bg-mint/40 p-4">
               <p className="font-semibold">Upcoming changes to hours</p>

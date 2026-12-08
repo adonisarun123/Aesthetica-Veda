@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
+import { TeamDirectory } from "@/components/TeamDirectory";
 import { getProfessionals } from "@/lib/data";
 import { breadcrumbs, graph, webPage } from "@/lib/schema-org";
 
@@ -15,7 +15,9 @@ export const metadata: Metadata = {
 
 export default async function TeamPage() {
   const team = await getProfessionals();
-  const groups = [...new Set(team.map((p) => p.team))];
+  const seen = new Map<string, string>();
+  for (const p of team) for (const b of p.branches) seen.set(b.slug, b.name);
+  const clinics = [...seen].map(([slug, name]) => ({ slug, name }));
   const crumbs = [
     { name: "Home", path: "/" },
     { name: "Our team", path: "/our-team" },
@@ -31,52 +33,30 @@ export default async function TeamPage() {
             Our clinicians consult across our Bengaluru clinics. Reception will confirm who is available at the clinic
             you choose.
           </p>
-          <nav aria-label="Teams" className="mt-6 flex flex-wrap gap-2">
-            {groups.map((g) => (
-              <a
-                key={g}
-                href={`#${g.toLowerCase().replace(/\s+/g, "-")}`}
-                className="rounded-full border border-olive bg-white px-4 py-1.5 text-base text-olive-deep no-underline hover:bg-mint"
-              >
-                {g}
-              </a>
-            ))}
-          </nav>
         </div>
       </div>
-      <div className="wrap py-12">
-        {groups.map((g) => (
-          <section key={g} id={g.toLowerCase().replace(/\s+/g, "-")} aria-labelledby={`${g}-h`} className="mt-12 first:mt-0">
-            <h2 id={`${g}-h`} className="text-3xl">
-              {g}
-            </h2>
-            <ul className="mt-6 grid grid-cols-2 gap-6 md:grid-cols-3 lg:grid-cols-4">
-              {team
-                .filter((p) => p.team === g)
-                .map((p) => (
-                  <li key={p.slug}>
-                    <Link href={`/our-team/${p.slug}`} className="group block no-underline">
-                      {p.portrait ? (
-                        <Image
-                          src={p.portrait.src}
-                          alt={p.portrait.alt}
-                          width={400}
-                          height={400}
-                          sizes="(min-width: 1024px) 22vw, (min-width: 768px) 30vw, 45vw"
-                          className="aspect-square w-full rounded-xl bg-mint object-cover object-top"
-                        />
-                      ) : (
-                        <div className="aspect-square w-full rounded-xl bg-mint" aria-hidden />
-                      )}
-                      <p className="mt-3 text-xl font-semibold text-olive-deep group-hover:underline">{p.name}</p>
-                      {p.qualifications ? <p className="text-base text-muted">{p.qualifications}</p> : null}
-                      {p.role ? <p className="mt-1 text-base">{p.role}</p> : null}
-                    </Link>
-                  </li>
-                ))}
-            </ul>
-          </section>
-        ))}
+      <div className="wrap py-10 md:py-12">
+        <TeamDirectory
+          team={team.map((p) => ({
+            slug: p.slug!,
+            name: p.name,
+            team: p.team,
+            qualifications: p.qualifications,
+            role: p.role,
+            portrait: p.portrait,
+            branches: p.branches,
+          }))}
+          clinics={clinics}
+        />
+        <div className="mt-14 flex flex-col items-start gap-4 rounded-2xl bg-olive-deep p-8 text-white md:flex-row md:items-center md:justify-between">
+          <div>
+            <h2 className="text-3xl text-white">Not sure who to see?</h2>
+            <p className="mt-2 text-white/85">Tell us what you need and reception will match you with the right clinician.</p>
+          </div>
+          <Link href="/contact-us#request" className="btn border-2 border-white bg-white text-olive-deep hover:bg-mint">
+            Request a consultation
+          </Link>
+        </div>
       </div>
     </>
   );

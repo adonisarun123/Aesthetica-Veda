@@ -22,6 +22,26 @@ const norm = (s: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
+/** Edit distance with an early exit once it exceeds `max`. */
+function within(a: string, b: string, max: number) {
+  if (Math.abs(a.length - b.length) > max) return false;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      best = Math.min(best, cur[j]);
+    }
+    if (best > max) return false;
+    prev = cur;
+  }
+  return prev[b.length] <= max;
+}
+
+/** Typos allowed for a search term: none for short words, one from 4 letters, two from 8. */
+const tolerance = (term: string) => (term.length >= 8 ? 2 : term.length >= 4 ? 1 : 0);
+
 function score(q: string, fields: { text: string; weight: number }[]) {
   const terms = q.split(" ").filter((t) => t.length > 1);
   if (!terms.length) return 0;
@@ -31,7 +51,16 @@ function score(q: string, fields: { text: string; weight: number }[]) {
     if (!t) continue;
     if (t === q) total += f.weight * 4;
     else if (t.includes(q)) total += f.weight * 2;
-    for (const term of terms) if (t.split(" ").some((w) => w.startsWith(term))) total += f.weight;
+    const words = t.split(" ");
+    for (const term of terms) {
+      if (words.some((w) => w.startsWith(term))) total += f.weight;
+      else {
+        const max = f.weight >= 3 ? tolerance(term) : 0; // fuzzy only on names and synonyms
+        // "rhinoplsty", "aligners" for "alligners", "teeth" for "teth"
+        if (max && words.some((w) => within(term, w, max) || (w.length > term.length && within(term, w.slice(0, term.length), max))))
+          total += f.weight * 0.6;
+      }
+    }
   }
   return total;
 }
@@ -161,6 +190,15 @@ async function Results({ searchParams }: { searchParams: PageProps<"/search">["s
         </ul>
       ) : (
         <div className="mt-6 max-w-2xl">
+          <ul className="mb-6 flex flex-wrap gap-3">
+            {hubs.map((h) => (
+              <li key={h.slug}>
+                <Link href={`/${h.slug}`} className="rounded-full border border-olive px-4 py-1.5 text-olive-deep no-underline hover:bg-mint">
+                  {h.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
           <p>
             Try a different word, browse treatments by area, or{" "}
             <Link href="/contact-us#request" className="link">

@@ -26,6 +26,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: abs("/our-team"), priority: 0.6 },
     ...team.map((p) => ({ url: abs(`/our-team/${p.slug}`), lastModified: p.updatedAt, priority: 0.5 })),
     { url: abs("/contact-us"), priority: 0.7 },
+    { url: abs("/patient-resources"), priority: 0.5 },
     { url: abs("/blog"), priority: 0.4 },
     { url: abs("/shop"), priority: 0.2 },
     ...pages.map((p) => ({ url: abs(p!.path), lastModified: p!.updatedAt, priority: 0.3 })),

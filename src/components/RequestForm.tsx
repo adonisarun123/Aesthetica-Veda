@@ -123,6 +123,7 @@ export function RequestForm({
   }
 
   if (state === "done") {
+    const chosen = options.branches.find((b) => b.slug === clinic);
     return (
       <div role="status" className="rounded-xl border-2 border-olive bg-mint/60 p-6 md:p-8" tabIndex={-1} ref={(el) => el?.focus()}>
         <h2 className="text-3xl">Thank you, we have your request</h2>
@@ -133,10 +134,30 @@ export function RequestForm({
           Our reception team will call you to arrange your consultation. This is a request, not a booked appointment: we
           will confirm the date and time with you on the call.
         </p>
-        <p className="mt-3">If you need to talk to us sooner, call the clinic you chose and mention your reference.</p>
-        <Link href="/" className="btn btn-outline mt-6">
-          Back to home
-        </Link>
+        {chosen ? (
+          <p className="mt-3">
+            You chose <strong className="font-semibold">{chosen.name}</strong>.
+            {chosen.phone ? (
+              <>
+                {" "}If you need to talk to us sooner, call{" "}
+                <a href={`tel:${chosen.phone}`} className="link">
+                  {chosen.phone.replace(/^\+91(\d{5})(\d{5})$/, "+91 $1 $2")}
+                </a>{" "}
+                and mention your reference.
+              </>
+            ) : null}
+          </p>
+        ) : (
+          <p className="mt-3">If you need to talk to us sooner, call any of our clinics and mention your reference.</p>
+        )}
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Link href="/patient-resources" className="btn btn-primary">
+            Prepare for your visit
+          </Link>
+          <Link href="/" className="btn btn-outline">
+            Back to home
+          </Link>
+        </div>
       </div>
     );
   }
