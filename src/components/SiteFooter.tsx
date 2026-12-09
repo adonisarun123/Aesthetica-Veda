@@ -77,6 +77,12 @@ export async function SiteFooter() {
           Information on this website is general and does not replace a consultation. Submitting a request does not book
           an appointment. In an emergency, call 112 or go to the nearest hospital.
         </p>
+        <p className="wrap pb-5 text-[0.8rem] tracking-wide text-white/60">
+          Website developed &amp; maintained by{" "}
+          <a href="https://www.monkmantra.com" target="_blank" rel="noopener" className="text-white/80 underline decoration-white/30 hover:text-white">
+            Monk Mantra
+          </a>
+        </p>
       </div>
       <div className="h-20 lg:hidden" aria-hidden />
     </footer>
