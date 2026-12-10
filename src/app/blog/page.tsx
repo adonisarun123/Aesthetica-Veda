@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ARTICLE_CATEGORIES, getArticles } from "@/lib/data";
 import { displayDate } from "@/lib/format";
+import { CtaBand } from "@/components/CtaBand";
 
 export const metadata: Metadata = {
   title: "Patient Guides · Skin, Hair & Dental Advice · Aesthetica Veda",
@@ -103,6 +104,11 @@ async function GuideList({ searchParams }: { searchParams: PageProps<"/blog">["s
           ))}
         </nav>
       ) : null}
+
+      <CtaBand
+        title="Have a question a guide does not answer?"
+        text="Every skin, hair and smile is different. A short consultation gives you advice that fits you."
+      />
     </div>
   );
 }

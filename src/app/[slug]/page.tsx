@@ -8,6 +8,7 @@ import { getArticles, getBranches, getHub, getHubs, getPublishedTreatmentSlugs, 
 import { CENTRAL_EMAIL } from "@/lib/site";
 import { displayDate, displayPhone } from "@/lib/format";
 import { breadcrumbs, graph, hubPage, treatmentPage } from "@/lib/schema-org";
+import { InlineCta } from "@/components/CtaBand";
 
 /*
  * Root-level slugs serve two templates (PRD section 11): the four treatment
@@ -65,6 +66,14 @@ async function HubView({ data }: { data: NonNullable<Awaited<ReturnType<typeof g
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-4 text-5xl">{hub.name} treatments</h1>
           <p className="mt-4 max-w-2xl text-xl">{hub.intro}</p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link href="/contact-us#request" className="btn btn-primary">
+              Request a consultation
+            </Link>
+            <button type="button" data-open-contact className="btn btn-outline">
+              Call a clinic
+            </button>
+          </div>
         </div>
       </div>
       <div className="wrap py-12">
@@ -153,6 +162,11 @@ async function TreatmentView({ data }: { data: NonNullable<Awaited<ReturnType<ty
       <div className="wrap grid gap-10 py-12 lg:grid-cols-[1fr_18rem]">
         <article>
           <Sections sections={shown} title={t.name} />
+          <InlineCta
+            text={`Wondering if ${t.name.toLowerCase()} is right for you?`}
+            href={`/contact-us?treatment=${t.slug}#request`}
+            label="Ask a specialist"
+          />
           <FaqList faqs={t.faqs} />
 
           <section id="find-care" aria-labelledby="find-care-h" className="mt-12">
@@ -295,9 +309,14 @@ function RequestBand({ label }: { label: string }) {
         <h2 className="text-3xl text-white">Not sure which {label} is right for you?</h2>
         <p className="mt-2 text-white/85">Request a consultation and a clinician will talk through your options.</p>
       </div>
-      <Link href="/contact-us#request" className="btn border-2 border-white bg-white text-olive-deep hover:bg-mint">
-        Request a consultation
-      </Link>
+      <div className="flex flex-wrap gap-3">
+        <Link href="/contact-us#request" className="btn border-2 border-white bg-white text-olive-deep hover:bg-mint">
+          Request a consultation
+        </Link>
+        <button type="button" data-open-contact className="btn border-2 border-white/60 text-white hover:bg-white/10">
+          Call a clinic
+        </button>
+      </div>
     </div>
   );
 }

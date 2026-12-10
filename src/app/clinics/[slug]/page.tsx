@@ -10,6 +10,7 @@ import { YouTube } from "@/components/YouTube";
 import { getBranch, getBranches, getHubs } from "@/lib/data";
 import { directionsUrl, displayDate, oneLineAddress, weeklyHours } from "@/lib/format";
 import { breadcrumbs, clinic, graph, webPage } from "@/lib/schema-org";
+import { CtaBand } from "@/components/CtaBand";
 
 export async function generateStaticParams() {
   const branches = await getBranches();
@@ -167,6 +168,13 @@ export default async function ClinicPage({ params }: PageProps<"/clinics/[slug]"
             </div>
           </section>
         ) : null}
+
+        <CtaBand
+          title={`Visit us at ${b.shortName}`}
+          text="Send a request for this clinic and reception will call you to confirm a date, time and clinician."
+          primary={{ href: `/contact-us?clinic=${b.slug}#request`, label: `Request at ${b.shortName}` }}
+          secondary={{ href: "/patient-resources", label: "Prepare for your visit" }}
+        />
       </div>
     </>
   );

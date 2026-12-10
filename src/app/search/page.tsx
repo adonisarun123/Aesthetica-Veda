@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { getArticles, getHubs, getProfessionals, getTreatmentsIndex } from "@/lib/data";
+import { CtaBand } from "@/components/CtaBand";
 
 export const metadata: Metadata = {
   title: "Search · Aesthetica Veda",
@@ -208,6 +209,10 @@ async function Results({ searchParams }: { searchParams: PageProps<"/search">["s
           </p>
         </div>
       )}
+      <CtaBand
+        title="Can't find what you need?"
+        text="Tell us what you are looking for and reception will point you to the right treatment and clinician."
+      />
     </>
   );
 }

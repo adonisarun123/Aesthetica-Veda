@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { getBranches } from "@/lib/data";
 import { directionsUrl, displayPhone } from "@/lib/format";
 import { breadcrumbs, graph, webPage } from "@/lib/schema-org";
+import { CtaBand } from "@/components/CtaBand";
 
 export const metadata: Metadata = {
   title: "Preparing for Your Visit · Aesthetica Veda",
@@ -118,6 +119,12 @@ export default async function PatientResourcesPage() {
               heard from us, call any clinic and reception will find it.
             </p>
           </section>
+
+          <CtaBand
+            className=""
+            title="Ready to book?"
+            text="Send a request and reception will call you to agree a date, time and clinic."
+          />
         </div>
 
         <aside className="space-y-4 lg:sticky lg:top-28 lg:self-start" aria-label="Clinics">

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Sections } from "./Blocks";
 import { Breadcrumbs } from "./Breadcrumbs";
@@ -43,13 +42,5 @@ export async function CmsPage({ path, children }: { path: string; children?: Rea
         </div>
       </div>
     </>
-  );
-}
-
-export function RequestLink() {
-  return (
-    <Link href="/contact-us#request" className="btn btn-primary mt-10">
-      Request a consultation
-    </Link>
   );
 }

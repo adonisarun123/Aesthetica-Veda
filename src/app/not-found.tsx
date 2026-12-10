@@ -13,6 +13,14 @@ export default function NotFound() {
         <input id="nf-q" name="q" type="search" className="field" placeholder="Search treatments" />
         <button className="btn btn-primary shrink-0">Search</button>
       </form>
+      <div className="mt-8 flex flex-wrap gap-3">
+        <Link href="/contact-us#request" className="btn btn-primary">
+          Request a consultation
+        </Link>
+        <button type="button" data-open-contact className="btn btn-outline">
+          Call a clinic
+        </button>
+      </div>
       <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
         <li>
           <Link href="/" className="link">

@@ -69,6 +69,7 @@ src/app/                 Routes (below)
 | `/clinics`, `/clinics/{slug}` | Whitefield, HRBR Layout, Koramangala. Sarjapur Road is held |
 | `/blog`, `/f/{slug}` | Guides with category filter. Migrated guides are `noindex` until approved |
 | `/patient-resources` | Preparing for your visit: what to bring, what happens, questions to ask. Linked after a request |
+| `/thank-you` | Every successful request lands here (`?ref=&clinic=&treatment=`). Shows the reference only; noindex |
 | `/contact-us#request` | Request form. Accepts `?clinic=`, `?treatment=`, `?clinician=` to preselect |
 | `/about`, `/careers`, `/privacy-policy`, `/terms-and-conditions`, `/editorial-policy` | Pages from the `pages` table |
 | `/search` | Internal search over names, legacy labels and synonyms ("nose job", "hair fall", "aligners"), tolerant of small typos |

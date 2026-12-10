@@ -60,6 +60,14 @@ export default async function ProfessionalPage({ params }: PageProps<"/our-team/
             <h1 className="mt-2 text-5xl">{pro.name}</h1>
             {pro.qualifications ? <p className="mt-3 text-xl text-muted">{pro.qualifications}</p> : null}
             {pro.role ? <p className="mt-1 text-xl">{pro.role}</p> : null}
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href={`/contact-us?clinician=${pro.slug}#request`} className="btn btn-primary">
+                Request with {pro.name}
+              </Link>
+              <button type="button" data-open-contact className="btn btn-outline">
+                Call a clinic
+              </button>
+            </div>
 
             <div className="prose-av mt-8">
               {pro.bio.map((para, i) => (

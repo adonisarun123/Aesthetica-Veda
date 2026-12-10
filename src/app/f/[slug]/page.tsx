@@ -7,6 +7,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { getArticle, getArticles } from "@/lib/data";
 import { displayDate } from "@/lib/format";
 import { article as articleNode, breadcrumbs, graph, webPage } from "@/lib/schema-org";
+import { CtaBand } from "@/components/CtaBand";
+
+const GUIDE_HUB: Record<string, string> = { acne: "skin", skincare: "skin", hair: "hair", dental: "dental" };
 
 export async function generateStaticParams() {
   const all = await getArticles();
@@ -76,15 +79,20 @@ export default async function ArticlePage({ params }: PageProps<"/f/[slug]">) {
         <div className="mt-10 max-w-3xl">
           <Sections sections={a.body} title={a.title} />
         </div>
-        <aside className="mt-12 max-w-3xl rounded-xl bg-mint/60 p-6">
-          <p>
-            This guide is general information and does not replace a consultation. To discuss your situation with a
-            clinician, request a consultation and our reception team will call you.
-          </p>
-          <Link href="/contact-us#request" className="btn btn-primary mt-4">
-            Request a consultation
-          </Link>
-        </aside>
+        <p className="mt-12 max-w-3xl rounded-xl border-l-4 border-sage bg-mint/40 p-4 text-base">
+          This guide is general information and does not replace a consultation.
+        </p>
+        <div className="max-w-4xl">
+          <CtaBand
+            title="Talk to a specialist about this"
+            text="Request a consultation and our reception team will call you to arrange a visit with the right clinician."
+            secondary={
+              a.category && GUIDE_HUB[a.category]
+                ? { href: `/${GUIDE_HUB[a.category]}`, label: "Explore treatments" }
+                : "call"
+            }
+          />
+        </div>
       </article>
     </>
   );

@@ -4,7 +4,9 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ClinicFacts } from "@/components/ClinicFacts";
 import { JsonLd } from "@/components/JsonLd";
 import { getBranches } from "@/lib/data";
+import { directionsUrl } from "@/lib/format";
 import { breadcrumbs, clinic, graph, webPage } from "@/lib/schema-org";
+import { CtaBand, InlineCta } from "@/components/CtaBand";
 
 export const metadata: Metadata = {
   title: "Our Clinics in Whitefield, HRBR Layout & Koramangala · Aesthetica Veda",
@@ -44,16 +46,33 @@ export default async function ClinicsPage() {
                 <Link href={`/clinics/${b.slug}`} className="link">
                   Clinic details
                 </Link>
-                <Link href={`/contact-us?clinic=${b.slug}#request`} className="link">
-                  Request at {b.shortName}
-                </Link>
               </div>
+            </div>
+            <div className="mt-4 flex flex-wrap gap-3">
+              <Link href={`/contact-us?clinic=${b.slug}#request`} className="btn btn-primary">
+                Request at {b.shortName}
+              </Link>
+              {b.phone ? (
+                <a href={`tel:${b.phone}`} className="btn btn-outline">
+                  Call {b.shortName}
+                </a>
+              ) : null}
+              <a href={directionsUrl(b)} className="btn btn-outline" target="_blank" rel="noopener">
+                Directions
+              </a>
             </div>
             <div className="mt-5">
               <ClinicFacts b={b} />
             </div>
           </section>
         ))}
+        <CtaBand
+          className="mt-4"
+          title="Not sure which clinic suits you?"
+          text="Choose “Help me choose” on the request form and reception will suggest the clinic and clinician that fit your needs."
+          primary={{ href: "/contact-us?clinic=help#request", label: "Help me choose" }}
+          secondary={{ href: "/our-team", label: "Meet our clinicians" }}
+        />
       </div>
     </>
   );

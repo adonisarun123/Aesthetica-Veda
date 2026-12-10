@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useId, useRef, useState } from "react";
 
 type Options = {
@@ -38,13 +39,14 @@ export function RequestForm({
   consentText: string;
 }) {
   const ids = useId();
+  const router = useRouter();
   const keyRef = useRef<string | null>(null);
   const summaryRef = useRef<HTMLDivElement>(null);
   const [errors, setErrors] = useState<Errors>({});
   const [state, setState] = useState<"idle" | "sending" | "done" | "failed" | "limited">("idle");
   const [receipt, setReceipt] = useState<string | null>(null);
   const [clinic, setClinic] = useState(
-    initial.clinic && options.branches.some((b) => b.slug === initial.clinic) ? initial.clinic : "",
+    initial.clinic && (initial.clinic === "help" || options.branches.some((b) => b.slug === initial.clinic)) ? initial.clinic : "",
   );
   const [clinician, setClinician] = useState(
     initial.clinician && options.professionals.some((p) => p.slug === initial.clinician) ? initial.clinician : "",
@@ -97,6 +99,11 @@ export function RequestForm({
         setReceipt(data.receipt);
         setState("done");
         keyRef.current = null;
+        // Every successful request ends on the thank-you page (shareable, trackable later with consent).
+        const q = new URLSearchParams({ ref: data.receipt });
+        if (body.clinic) q.set("clinic", body.clinic);
+        if (body.treatment) q.set("treatment", body.treatment);
+        router.push(`/thank-you?${q}`);
         return;
       }
       if (res.status === 422) {
